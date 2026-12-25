@@ -1,0 +1,758 @@
+{
+  "stage": "T6.4 Morphology and Connected Components",
+  "implementation": {
+    "scratch_dependencies": [
+      "NumPy"
+    ],
+    "opencv_imported_in_scratch_modules": false,
+    "morphology_method": "vectorized sliding_window_view + boolean reductions",
+    "ccl_method": "Flood Fill / DFS",
+    "foreground_definition": "non-zero pixels",
+    "background_label": 0,
+    "default_border": "neutral OpenCV morphologyDefaultBorderValue semantics"
+  },
+  "acceptance_criteria": {
+    "morphology_pixel_agreement": 1.0,
+    "morphology_iou": 1.0,
+    "ccl_partition_equivalence": 1.0,
+    "ccl_component_count_agreement": 1.0,
+    "ccl_area_bbox_centroid_agreement": 1.0,
+    "centroid_absolute_tolerance_pixels": 1e-12
+  },
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "opencv": "5.0.0",
+    "platform": "Windows-11-10.0.22631-SP0"
+  },
+  "t3_dataset_summary": [
+    {
+      "dataset": "computer_vision",
+      "split": "development",
+      "cells": 100,
+      "morphology_comparisons": 1600,
+      "morphology_passes": 1600,
+      "morphology_min_pixel_agreement": 1.0,
+      "morphology_min_iou": 1.0,
+      "ccl_comparisons": 200,
+      "ccl_passes": 200
+    },
+    {
+      "dataset": "nature",
+      "split": "development",
+      "cells": 121,
+      "morphology_comparisons": 1936,
+      "morphology_passes": 1936,
+      "morphology_min_pixel_agreement": 1.0,
+      "morphology_min_iou": 1.0,
+      "ccl_comparisons": 242,
+      "ccl_passes": 242
+    },
+    {
+      "dataset": "card_games",
+      "split": "development",
+      "cells": 225,
+      "morphology_comparisons": 3600,
+      "morphology_passes": 3600,
+      "morphology_min_pixel_agreement": 1.0,
+      "morphology_min_iou": 1.0,
+      "ccl_comparisons": 450,
+      "ccl_passes": 450
+    },
+    {
+      "dataset": "board_games",
+      "split": "holdout",
+      "cells": 100,
+      "morphology_comparisons": 1600,
+      "morphology_passes": 1600,
+      "morphology_min_pixel_agreement": 1.0,
+      "morphology_min_iou": 1.0,
+      "ccl_comparisons": 200,
+      "ccl_passes": 200
+    },
+    {
+      "dataset": "music",
+      "split": "holdout",
+      "cells": 225,
+      "morphology_comparisons": 3600,
+      "morphology_passes": 3600,
+      "morphology_min_pixel_agreement": 1.0,
+      "morphology_min_iou": 1.0,
+      "ccl_comparisons": 450,
+      "ccl_passes": 450
+    }
+  ],
+  "morphology": {
+    "comparisons": 12336,
+    "passes": 12336,
+    "pixel_agreement_min": 1.0,
+    "iou_min": 1.0,
+    "different_pixels_total": 0,
+    "kernels": [
+      "rect_3x3",
+      "cross_3x3",
+      "rect_5x5",
+      "cross_5x5"
+    ],
+    "operations": [
+      "erosion",
+      "dilation",
+      "opening",
+      "closing"
+    ]
+  },
+  "connected_components": {
+    "comparisons": 1542,
+    "passes": 1542,
+    "partition_equivalent_all": true,
+    "statistics_equivalent_all": true,
+    "connectivities": [
+      4,
+      8
+    ]
+  },
+  "saved_camera_snapshots": [
+    {
+      "filename": "T01_baseline_front.jpg",
+      "path": "data\\snapshots\\live_testing\\run_20261215_104936\\T01_baseline_front.jpg",
+      "original_width": 1280,
+      "original_height": 720,
+      "evaluation_width": 640,
+      "evaluation_height": 360,
+      "scale": 0.5,
+      "foreground_pixels": 15182,
+      "ccl_components_numpy": 137,
+      "ccl_components_opencv": 137,
+      "ccl_partition_equivalent": true,
+      "ccl_statistics_equivalent": true,
+      "morphology": [
+        {
+          "operation": "erosion",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 3866,
+          "foreground_opencv": 3866,
+          "status": "PASS"
+        },
+        {
+          "operation": "dilation",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 27565,
+          "foreground_opencv": 27565,
+          "status": "PASS"
+        },
+        {
+          "operation": "opening",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 10024,
+          "foreground_opencv": 10024,
+          "status": "PASS"
+        },
+        {
+          "operation": "closing",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 16048,
+          "foreground_opencv": 16048,
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "filename": "T02_clockwise_10.jpg",
+      "path": "data\\snapshots\\live_testing\\run_20261215_104936\\T02_clockwise_10.jpg",
+      "original_width": 1280,
+      "original_height": 720,
+      "evaluation_width": 640,
+      "evaluation_height": 360,
+      "scale": 0.5,
+      "foreground_pixels": 15748,
+      "ccl_components_numpy": 185,
+      "ccl_components_opencv": 185,
+      "ccl_partition_equivalent": true,
+      "ccl_statistics_equivalent": true,
+      "morphology": [
+        {
+          "operation": "erosion",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 2980,
+          "foreground_opencv": 2980,
+          "status": "PASS"
+        },
+        {
+          "operation": "dilation",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 30415,
+          "foreground_opencv": 30415,
+          "status": "PASS"
+        },
+        {
+          "operation": "opening",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 8947,
+          "foreground_opencv": 8947,
+          "status": "PASS"
+        },
+        {
+          "operation": "closing",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 17269,
+          "foreground_opencv": 17269,
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "filename": "T03_counterclockwise_10.jpg",
+      "path": "data\\snapshots\\live_testing\\run_20261215_104936\\T03_counterclockwise_10.jpg",
+      "original_width": 1280,
+      "original_height": 720,
+      "evaluation_width": 640,
+      "evaluation_height": 360,
+      "scale": 0.5,
+      "foreground_pixels": 25062,
+      "ccl_components_numpy": 182,
+      "ccl_components_opencv": 182,
+      "ccl_partition_equivalent": true,
+      "ccl_statistics_equivalent": true,
+      "morphology": [
+        {
+          "operation": "erosion",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 9954,
+          "foreground_opencv": 9954,
+          "status": "PASS"
+        },
+        {
+          "operation": "dilation",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 42047,
+          "foreground_opencv": 42047,
+          "status": "PASS"
+        },
+        {
+          "operation": "opening",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 15632,
+          "foreground_opencv": 15632,
+          "status": "PASS"
+        },
+        {
+          "operation": "closing",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 27352,
+          "foreground_opencv": 27352,
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "filename": "T04_clockwise_20.jpg",
+      "path": "data\\snapshots\\live_testing\\run_20261215_104936\\T04_clockwise_20.jpg",
+      "original_width": 1280,
+      "original_height": 720,
+      "evaluation_width": 640,
+      "evaluation_height": 360,
+      "scale": 0.5,
+      "foreground_pixels": 17141,
+      "ccl_components_numpy": 204,
+      "ccl_components_opencv": 204,
+      "ccl_partition_equivalent": true,
+      "ccl_statistics_equivalent": true,
+      "morphology": [
+        {
+          "operation": "erosion",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 4584,
+          "foreground_opencv": 4584,
+          "status": "PASS"
+        },
+        {
+          "operation": "dilation",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 32477,
+          "foreground_opencv": 32477,
+          "status": "PASS"
+        },
+        {
+          "operation": "opening",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 8872,
+          "foreground_opencv": 8872,
+          "status": "PASS"
+        },
+        {
+          "operation": "closing",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 18646,
+          "foreground_opencv": 18646,
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "filename": "T05_counterclockwise_20.jpg",
+      "path": "data\\snapshots\\live_testing\\run_20261215_104936\\T05_counterclockwise_20.jpg",
+      "original_width": 1280,
+      "original_height": 720,
+      "evaluation_width": 640,
+      "evaluation_height": 360,
+      "scale": 0.5,
+      "foreground_pixels": 19528,
+      "ccl_components_numpy": 174,
+      "ccl_components_opencv": 174,
+      "ccl_partition_equivalent": true,
+      "ccl_statistics_equivalent": true,
+      "morphology": [
+        {
+          "operation": "erosion",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 5536,
+          "foreground_opencv": 5536,
+          "status": "PASS"
+        },
+        {
+          "operation": "dilation",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 35439,
+          "foreground_opencv": 35439,
+          "status": "PASS"
+        },
+        {
+          "operation": "opening",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 10242,
+          "foreground_opencv": 10242,
+          "status": "PASS"
+        },
+        {
+          "operation": "closing",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 21530,
+          "foreground_opencv": 21530,
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "filename": "T06_far_distance.jpg",
+      "path": "data\\snapshots\\live_testing\\run_20261215_104936\\T06_far_distance.jpg",
+      "original_width": 1280,
+      "original_height": 720,
+      "evaluation_width": 640,
+      "evaluation_height": 360,
+      "scale": 0.5,
+      "foreground_pixels": 35635,
+      "ccl_components_numpy": 262,
+      "ccl_components_opencv": 262,
+      "ccl_partition_equivalent": true,
+      "ccl_statistics_equivalent": true,
+      "morphology": [
+        {
+          "operation": "erosion",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 25316,
+          "foreground_opencv": 25316,
+          "status": "PASS"
+        },
+        {
+          "operation": "dilation",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 48778,
+          "foreground_opencv": 48778,
+          "status": "PASS"
+        },
+        {
+          "operation": "opening",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 28852,
+          "foreground_opencv": 28852,
+          "status": "PASS"
+        },
+        {
+          "operation": "closing",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 37370,
+          "foreground_opencv": 37370,
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "filename": "T07_near_distance.jpg",
+      "path": "data\\snapshots\\live_testing\\run_20261215_104936\\T07_near_distance.jpg",
+      "original_width": 1280,
+      "original_height": 720,
+      "evaluation_width": 640,
+      "evaluation_height": 360,
+      "scale": 0.5,
+      "foreground_pixels": 16739,
+      "ccl_components_numpy": 124,
+      "ccl_components_opencv": 124,
+      "ccl_partition_equivalent": true,
+      "ccl_statistics_equivalent": true,
+      "morphology": [
+        {
+          "operation": "erosion",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 4740,
+          "foreground_opencv": 4740,
+          "status": "PASS"
+        },
+        {
+          "operation": "dilation",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 29453,
+          "foreground_opencv": 29453,
+          "status": "PASS"
+        },
+        {
+          "operation": "opening",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 13164,
+          "foreground_opencv": 13164,
+          "status": "PASS"
+        },
+        {
+          "operation": "closing",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 17419,
+          "foreground_opencv": 17419,
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "filename": "T08_left_shadow.jpg",
+      "path": "data\\snapshots\\live_testing\\run_20261215_104936\\T08_left_shadow.jpg",
+      "original_width": 1280,
+      "original_height": 720,
+      "evaluation_width": 640,
+      "evaluation_height": 360,
+      "scale": 0.5,
+      "foreground_pixels": 14144,
+      "ccl_components_numpy": 132,
+      "ccl_components_opencv": 132,
+      "ccl_partition_equivalent": true,
+      "ccl_statistics_equivalent": true,
+      "morphology": [
+        {
+          "operation": "erosion",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 2838,
+          "foreground_opencv": 2838,
+          "status": "PASS"
+        },
+        {
+          "operation": "dilation",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 26756,
+          "foreground_opencv": 26756,
+          "status": "PASS"
+        },
+        {
+          "operation": "opening",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 8812,
+          "foreground_opencv": 8812,
+          "status": "PASS"
+        },
+        {
+          "operation": "closing",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 15043,
+          "foreground_opencv": 15043,
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "filename": "T09_right_shadow.jpg",
+      "path": "data\\snapshots\\live_testing\\run_20261215_104936\\T09_right_shadow.jpg",
+      "original_width": 1280,
+      "original_height": 720,
+      "evaluation_width": 640,
+      "evaluation_height": 360,
+      "scale": 0.5,
+      "foreground_pixels": 17528,
+      "ccl_components_numpy": 130,
+      "ccl_components_opencv": 130,
+      "ccl_partition_equivalent": true,
+      "ccl_statistics_equivalent": true,
+      "morphology": [
+        {
+          "operation": "erosion",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 4236,
+          "foreground_opencv": 4236,
+          "status": "PASS"
+        },
+        {
+          "operation": "dilation",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 31890,
+          "foreground_opencv": 31890,
+          "status": "PASS"
+        },
+        {
+          "operation": "opening",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 11323,
+          "foreground_opencv": 11323,
+          "status": "PASS"
+        },
+        {
+          "operation": "closing",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 18672,
+          "foreground_opencv": 18672,
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "filename": "T10_low_light.jpg",
+      "path": "data\\snapshots\\live_testing\\run_20261215_104936\\T10_low_light.jpg",
+      "original_width": 1280,
+      "original_height": 720,
+      "evaluation_width": 640,
+      "evaluation_height": 360,
+      "scale": 0.5,
+      "foreground_pixels": 23515,
+      "ccl_components_numpy": 122,
+      "ccl_components_opencv": 122,
+      "ccl_partition_equivalent": true,
+      "ccl_statistics_equivalent": true,
+      "morphology": [
+        {
+          "operation": "erosion",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 11033,
+          "foreground_opencv": 11033,
+          "status": "PASS"
+        },
+        {
+          "operation": "dilation",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 36856,
+          "foreground_opencv": 36856,
+          "status": "PASS"
+        },
+        {
+          "operation": "opening",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 18981,
+          "foreground_opencv": 18981,
+          "status": "PASS"
+        },
+        {
+          "operation": "closing",
+          "pixel_agreement": 1.0,
+          "iou": 1.0,
+          "different_pixels": 0,
+          "foreground_scratch": 24305,
+          "foreground_opencv": 24305,
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    }
+  ],
+  "snapshot_count": 10,
+  "snapshot_passes": 10,
+  "real_cell_visual_example": {
+    "fixture": "computer_vision",
+    "cell_flat_index": 0,
+    "ground_truth_letter": "E",
+    "foreground_pixels": 486,
+    "components_8": 2,
+    "component_stats": [
+      {
+        "label": 1,
+        "area": 285,
+        "bbox": [
+          0,
+          0,
+          48,
+          48
+        ],
+        "centroid": [
+          13.284210526315789,
+          12.410526315789474
+        ]
+      },
+      {
+        "label": 2,
+        "area": 201,
+        "bbox": [
+          19,
+          17,
+          16,
+          21
+        ],
+        "centroid": [
+          24.99004975124378,
+          26.323383084577113
+        ]
+      }
+    ]
+  },
+  "benchmark_preview": [
+    {
+      "operation": "erosion",
+      "image_shape": [
+        48,
+        48
+      ],
+      "numpy_median_ms": 0.06815000233473256,
+      "numpy_mean_ms": 0.07117999921320006,
+      "numpy_std_ms": 0.006973062062529759,
+      "numpy_p95_ms": 0.08432499889750032,
+      "opencv_median_ms": 0.01174999852082692,
+      "opencv_mean_ms": 0.014139999257167801,
+      "opencv_std_ms": 0.006171417487735868,
+      "opencv_p95_ms": 0.0249549982981989,
+      "speed_ratio_opencv_over_numpy": 5.80000092884577
+    },
+    {
+      "operation": "dilation",
+      "image_shape": [
+        48,
+        48
+      ],
+      "numpy_median_ms": 0.06859999848529696,
+      "numpy_mean_ms": 0.06908999857841991,
+      "numpy_std_ms": 0.0033281980980487957,
+      "numpy_p95_ms": 0.07540999868069775,
+      "opencv_median_ms": 0.01125000198953785,
+      "opencv_mean_ms": 0.011320000339765102,
+      "opencv_std_ms": 0.0002712943532351468,
+      "opencv_p95_ms": 0.011775002349168062,
+      "speed_ratio_opencv_over_numpy": 6.097776564759084
+    },
+    {
+      "operation": "opening",
+      "image_shape": [
+        48,
+        48
+      ],
+      "numpy_median_ms": 0.11979999908362515,
+      "numpy_mean_ms": 0.12145999862696044,
+      "numpy_std_ms": 0.004188127140195671,
+      "numpy_p95_ms": 0.12885999931313563,
+      "opencv_median_ms": 0.018650000129127875,
+      "opencv_mean_ms": 0.019419999443925917,
+      "opencv_std_ms": 0.001979292831960475,
+      "opencv_p95_ms": 0.023034999321680513,
+      "speed_ratio_opencv_over_numpy": 6.42359239968688
+    },
+    {
+      "operation": "closing",
+      "image_shape": [
+        48,
+        48
+      ],
+      "numpy_median_ms": 0.11904999701073393,
+      "numpy_mean_ms": 0.12281999879633076,
+      "numpy_std_ms": 0.008849272050326484,
+      "numpy_p95_ms": 0.13787000061711294,
+      "opencv_median_ms": 0.0184499986062292,
+      "opencv_mean_ms": 0.020429999131010845,
+      "opencv_std_ms": 0.005718401012209292,
+      "opencv_p95_ms": 0.02967000109492799,
+      "speed_ratio_opencv_over_numpy": 6.452574851173135
+    }
+  ],
+  "notes": [
+    "The 5 T3 fixtures are real project photos and retain their Development/Holdout split.",
+    "All 10 saved camera snapshots were tested; no live camera session was opened.",
+    "Snapshot images were downscaled to a maximum dimension of 640 pixels for manageable CCL evaluation; original and evaluation sizes are recorded.",
+    "Otsu thresholding and image resizing occur only in this external evaluation script, not in the Scratch morphology/CCL modules.",
+    "Full benchmark campaign is reserved for T6.6."
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "stage": "T6.3 – Normalized Cross-Correlation",
+  "algorithm": "Zero-mean Normalized Cross-Correlation (TM_CCOEFF_NORMED equivalent for non-degenerate inputs)",
+  "scratch_module": "src/T6/template_matching.py",
+  "scratch_dependencies": [
+    "NumPy"
+  ],
+  "opencv_usage": "External reference only in this experiment script; not imported by the Scratch module.",
+  "real_project_preprocessing": "Existing T3 Otsu foreground isolation + 32x32 normalize_glyph",
+  "template_bank_shape": [
+    4,
+    26,
+    32,
+    32
+  ],
+  "template_fonts": [
+    "Liberation Sans Bold",
+    "Lato Regular",
+    "DejaVu Sans Mono",
+    "Noto Serif Regular"
+  ],
+  "datasets": [
+    {
+      "dataset": "computer_vision",
+      "split": "development",
+      "cells_total": 100,
+      "cells_evaluated": 100,
+      "cells_without_foreground": 0,
+      "scratch_accuracy": 1.0,
+      "scratch_vs_opencv_top1_agreement": 1.0,
+      "ncc_score_mae_vs_opencv": 3.7021550628788226e-08,
+      "ncc_score_max_abs_diff_vs_opencv": 2.829468288556569e-07
+    },
+    {
+      "dataset": "nature",
+      "split": "development",
+      "cells_total": 121,
+      "cells_evaluated": 121,
+      "cells_without_foreground": 0,
+      "scratch_accuracy": 0.9752066115702479,
+      "scratch_vs_opencv_top1_agreement": 1.0,
+      "ncc_score_mae_vs_opencv": 3.3802056057301294e-08,
+      "ncc_score_max_abs_diff_vs_opencv": 2.2082186484917443e-07
+    },
+    {
+      "dataset": "card_games",
+      "split": "development",
+      "cells_total": 225,
+      "cells_evaluated": 225,
+      "cells_without_foreground": 0,
+      "scratch_accuracy": 0.92,
+      "scratch_vs_opencv_top1_agreement": 1.0,
+      "ncc_score_mae_vs_opencv": 3.266096248263866e-08,
+      "ncc_score_max_abs_diff_vs_opencv": 2.852803949737748e-07
+    },
+    {
+      "dataset": "board_games",
+      "split": "holdout",
+      "cells_total": 100,
+      "cells_evaluated": 100,
+      "cells_without_foreground": 0,
+      "scratch_accuracy": 0.92,
+      "scratch_vs_opencv_top1_agreement": 1.0,
+      "ncc_score_mae_vs_opencv": 3.141017854909209e-08,
+      "ncc_score_max_abs_diff_vs_opencv": 2.2815967981593133e-07
+    },
+    {
+      "dataset": "music",
+      "split": "holdout",
+      "cells_total": 225,
+      "cells_evaluated": 225,
+      "cells_without_foreground": 0,
+      "scratch_accuracy": 0.9911111111111112,
+      "scratch_vs_opencv_top1_agreement": 1.0,
+      "ncc_score_mae_vs_opencv": 3.033199214086722e-08,
+      "ncc_score_max_abs_diff_vs_opencv": 2.3668177440150373e-07
+    }
+  ],
+  "overall": {
+    "cells_total": 771,
+    "cells_evaluated": 771,
+    "cells_correct": 740,
+    "recognition_accuracy": 0.959792477302205,
+    "scratch_vs_opencv_top1_agreement": 1.0,
+    "score_comparisons": 80184,
+    "ncc_score_mae_vs_opencv": 3.2563730857341516e-08,
+    "ncc_score_max_abs_difference_vs_opencv": 2.852803949737748e-07,
+    "acceptance": {
+      "opencv_max_abs_score_difference": 1e-05,
+      "opencv_score_map_mae": 1e-06,
+      "top1_agreement": 1.0,
+      "constant_template_policy": "scratch returns zero; OpenCV degenerate output excluded"
+    },
+    "opencv_score_comparison_pass": true,
+    "top1_agreement_pass": true
+  },
+  "robustness_experiments": [
+    {
+      "condition": "Exact",
+      "ncc": 1.0,
+      "ssd_mse": 0.0
+    },
+    {
+      "condition": "Brightness +35",
+      "ncc": 1.0,
+      "ssd_mse": 1225.0
+    },
+    {
+      "condition": "Contrast ×1.35",
+      "ncc": 1.0,
+      "ssd_mse": 488.1015154006425
+    },
+    {
+      "condition": "Gaussian noise σ=8",
+      "ncc": 0.9923659238503011,
+      "ssd_mse": 61.72086761423134
+    },
+    {
+      "condition": "Gaussian blur 3×3",
+      "ncc": 0.9703152058203764,
+      "ssd_mse": 265.78270263671874
+    }
+  ],
+  "cross_font_validation": {
+    "method": "Leave one source font out; compare each source glyph against templates from the other three fonts.",
+    "queries": 104,
+    "top1_accuracy": 0.8653846153846154,
+    "confusable_letters": [
+      "O",
+      "Q",
+      "D",
+      "I",
+      "L"
+    ],
+    "confusable_pair_results": [
+      {
+        "source_font": "Liberation Sans Bold",
+        "ground_truth": "D",
+        "predicted": "D",
+        "correct": true,
+        "same_letter_score": 0.8447650804311233,
+        "top_competitor": "O",
+        "top_competitor_score": 0.6642508629909386
+      },
+      {
+        "source_font": "Liberation Sans Bold",
+        "ground_truth": "I",
+        "predicted": "I",
+        "correct": true,
+        "same_letter_score": 0.8816979666233932,
+        "top_competitor": "J",
+        "top_competitor_score": 0.7537950480567746
+      },
+      {
+        "source_font": "Liberation Sans Bold",
+        "ground_truth": "L",
+        "predicted": "L",
+        "correct": true,
+        "same_letter_score": 0.7508322499840339,
+        "top_competitor": "C",
+        "top_competitor_score": 0.6156955086214757
+      },
+      {
+        "source_font": "Liberation Sans Bold",
+        "ground_truth": "O",
+        "predicted": "O",
+        "correct": true,
+        "same_letter_score": 0.8353036735182954,
+        "top_competitor": "C",
+        "top_competitor_score": 0.6564411773069817
+      },
+      {
+        "source_font": "Liberation Sans Bold",
+        "ground_truth": "Q",
+        "predicted": "Q",
+        "correct": true,
+        "same_letter_score": 0.750494962282726,
+        "top_competitor": "O",
+        "top_competitor_score": 0.5639948647462812
+      },
+      {
+        "source_font": "Lato Regular",
+        "ground_truth": "D",
+        "predicted": "D",
+        "correct": true,
+        "same_letter_score": 0.8447650804311233,
+        "top_competitor": "B",
+        "top_competitor_score": 0.6885598802918389
+      },
+      {
+        "source_font": "Lato Regular",
+        "ground_truth": "I",
+        "predicted": "I",
+        "correct": true,
+        "same_letter_score": 0.8966085122650918,
+        "top_competitor": "J",
+        "top_competitor_score": 0.8183602528901179
+      },
+      {
+        "source_font": "Lato Regular",
+        "ground_truth": "L",
+        "predicted": "L",
+        "correct": true,
+        "same_letter_score": 0.9846156415858542,
+        "top_competitor": "E",
+        "top_competitor_score": 0.7906549097024349
+      },
+      {
+        "source_font": "Lato Regular",
+        "ground_truth": "O",
+        "predicted": "O",
+        "correct": true,
+        "same_letter_score": 0.8353036735182954,
+        "top_competitor": "G",
+        "top_competitor_score": 0.748059126273399
+      },
+      {
+        "source_font": "Lato Regular",
+        "ground_truth": "Q",
+        "predicted": "Q",
+        "correct": true,
+        "same_letter_score": 0.6327501440220331,
+        "top_competitor": "O",
+        "top_competitor_score": 0.6082829898888495
+      },
+      {
+        "source_font": "DejaVu Sans Mono",
+        "ground_truth": "D",
+        "predicted": "B",
+        "correct": false,
+        "same_letter_score": 0.6084177032704263,
+        "top_competitor": "P",
+        "top_competitor_score": 0.6908118263340665
+      },
+      {
+        "source_font": "DejaVu Sans Mono",
+        "ground_truth": "I",
+        "predicted": "I",
+        "correct": true,
+        "same_letter_score": 0.8685458088315186,
+        "top_competitor": "T",
+        "top_competitor_score": 0.8066426364024796
+      },
+      {
+        "source_font": "DejaVu Sans Mono",
+        "ground_truth": "L",
+        "predicted": "L",
+        "correct": true,
+        "same_letter_score": 0.9846156415858542,
+        "top_competitor": "E",
+        "top_competitor_score": 0.8056686664830894
+      },
+      {
+        "source_font": "DejaVu Sans Mono",
+        "ground_truth": "O",
+        "predicted": "B",
+        "correct": false,
+        "same_letter_score": 0.43416090991385087,
+        "top_competitor": "Q",
+        "top_competitor_score": 0.617142240675221
+      },
+      {
+        "source_font": "DejaVu Sans Mono",
+        "ground_truth": "Q",
+        "predicted": "Q",
+        "correct": true,
+        "same_letter_score": 0.6831803277326499,
+        "top_competitor": "V",
+        "top_competitor_score": 0.4890333560644374
+      },
+      {
+        "source_font": "Noto Serif Regular",
+        "ground_truth": "D",
+        "predicted": "B",
+        "correct": false,
+        "same_letter_score": 0.6222068708422808,
+        "top_competitor": "U",
+        "top_competitor_score": 0.629247042246677
+      },
+      {
+        "source_font": "Noto Serif Regular",
+        "ground_truth": "I",
+        "predicted": "I",
+        "correct": true,
+        "same_letter_score": 0.8966085122650918,
+        "top_competitor": "T",
+        "top_competitor_score": 0.8122703452923787
+      },
+      {
+        "source_font": "Noto Serif Regular",
+        "ground_truth": "L",
+        "predicted": "L",
+        "correct": true,
+        "same_letter_score": 0.6169753653695225,
+        "top_competitor": "E",
+        "top_competitor_score": 0.5769102250000354
+      },
+      {
+        "source_font": "Noto Serif Regular",
+        "ground_truth": "O",
+        "predicted": "O",
+        "correct": true,
+        "same_letter_score": 0.744119794117169,
+        "top_competitor": "U",
+        "top_competitor_score": 0.7240150232707004
+      },
+      {
+        "source_font": "Noto Serif Regular",
+        "ground_truth": "Q",
+        "predicted": "Q",
+        "correct": true,
+        "same_letter_score": 0.750494962282726,
+        "top_competitor": "O",
+        "top_competitor_score": 0.617142240675221
+      }
+    ]
+  },
+  "sliding_window_demo": {
+    "expected_xy": [
+      54,
+      37
+    ],
+    "best_xy": [
+      54,
+      37
+    ],
+    "best_score": 0.9999989050846387,
+    "location_exact": true,
+    "score_map_mae_vs_opencv": 1.9125172093139408e-07,
+    "score_map_max_abs_diff_vs_opencv": 1.2107227054386493e-06,
+    "score_map_comparison_pass": true
+  },
+  "most_common_confusions": [
+    {
+      "ground_truth": "R",
+      "predicted": "P",
+      "count": 22
+    },
+    {
+      "ground_truth": "O",
+      "predicted": "D",
+      "count": 3
+    },
+    {
+      "ground_truth": "E",
+      "predicted": "F",
+      "count": 2
+    },
+    {
+      "ground_truth": "G",
+      "predicted": "C",
+      "count": 2
+    },
+    {
+      "ground_truth": "J",
+      "predicted": "I",
+      "count": 1
+    },
+    {
+      "ground_truth": "R",
+      "predicted": "F",
+      "count": 1
+    }
+  ],
+  "benchmark": {
+    "scope": "104 same-size 32x32 glyph/template comparisons; preprocessing excluded",
+    "numpy_scratch": {
+      "median_ms": 3.502900002786191,
+      "mean_ms": 3.8849900003697257,
+      "std_ms": 0.88644710365993,
+      "p95_ms": 5.531955001424649,
+      "runs": 20
+    },
+    "opencv_reference": {
+      "median_ms": 2.614599998196354,
+      "mean_ms": 2.7976849993137876,
+      "std_ms": 0.6767177310161867,
+      "p95_ms": 3.730114997233614,
+      "runs": 20
+    },
+    "opencv_over_numpy_median_speed_ratio": 1.3397460434493302
+  },
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "opencv": "5.0.0",
+    "platform": "Windows-11-10.0.22631-SP0"
+  },
+  "notes": [
+    "Development datasets: computer_vision, nature, card_games.",
+    "Holdout datasets: board_games, music; evaluated separately and not used for tuning.",
+    "Ground truth comes from the repository's manually transcribed T3 fixture files.",
+    "NCC Scratch module performs matching only; existing T3 Otsu isolation and glyph normalization are external input preparation.",
+    "Constant-template and constant-patch scores are set to zero by Scratch policy because correlation is mathematically undefined; OpenCV constant-template special handling is not used for strict parity claims.",
+    "Recognition accuracy is not the same as Scratch-vs-OpenCV agreement; both are reported separately."
+  ]
+}

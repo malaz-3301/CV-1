@@ -1,0 +1,36 @@
+algorithm,dataset,split,real_inputs,opencv_comparison,primary_error_metric,error_value,acceptance_status
+Normalized DLT,nature,development,1,getPerspectiveTransform + findHomography(method=0),max transfer difference (px),3.9337381098409903e-13,PASS
+Normalized DLT,board_games,holdout,1,getPerspectiveTransform + findHomography(method=0),max transfer difference (px),5.217532290852722e-13,PASS
+Normalized DLT,card_games,development,1,getPerspectiveTransform + findHomography(method=0),max transfer difference (px),4.856703836433968e-13,PASS
+Normalized DLT,music,holdout,1,getPerspectiveTransform + findHomography(method=0),max transfer difference (px),4.0990372275064023e-13,PASS
+Normalized DLT,computer_vision,development,1,getPerspectiveTransform + findHomography(method=0),max transfer difference (px),5.691442878088761e-13,PASS
+Inverse Warping,nature,development,1,warpPerspective(INTER_LINEAR),full-image MAE (intensity),0.00017909138407278834,PASS
+Inverse Warping,board_games,holdout,1,warpPerspective(INTER_LINEAR),full-image MAE (intensity),0.00017669460149826827,PASS
+Inverse Warping,card_games,development,1,warpPerspective(INTER_LINEAR),full-image MAE (intensity),0.0004328521820927353,PASS
+Inverse Warping,music,holdout,1,warpPerspective(INTER_LINEAR),full-image MAE (intensity),0.00018640151576986038,PASS
+Inverse Warping,computer_vision,development,1,warpPerspective(INTER_LINEAR),full-image MAE (intensity),0.00017994952215640632,PASS
+Inverse Warping,T01_baseline_front,saved_camera_snapshot,1,warpPerspective(INTER_LINEAR),full-image MAE (intensity),0.00012552627820494106,PASS
+Inverse Warping,T02_clockwise_10,saved_camera_snapshot,1,warpPerspective(INTER_LINEAR),full-image MAE (intensity),0.00014090898911574723,PASS
+Inverse Warping,T03_counterclockwise_10,saved_camera_snapshot,1,warpPerspective(INTER_LINEAR),full-image MAE (intensity),0.00014401622197856003,PASS
+Inverse Warping,T04_clockwise_20,saved_camera_snapshot,1,warpPerspective(INTER_LINEAR),full-image MAE (intensity),0.00013274315383232196,PASS
+Inverse Warping,T05_counterclockwise_20,saved_camera_snapshot,1,warpPerspective(INTER_LINEAR),full-image MAE (intensity),0.00012834634364640739,PASS
+Inverse Warping,T06_far_distance,saved_camera_snapshot,1,warpPerspective(INTER_LINEAR),full-image MAE (intensity),0.00011465238389313279,PASS
+Inverse Warping,T07_near_distance,saved_camera_snapshot,1,warpPerspective(INTER_LINEAR),full-image MAE (intensity),0.00014395622662269255,PASS
+Inverse Warping,T08_left_shadow,saved_camera_snapshot,1,warpPerspective(INTER_LINEAR),full-image MAE (intensity),0.00012217446265855902,PASS
+Inverse Warping,T09_right_shadow,saved_camera_snapshot,1,warpPerspective(INTER_LINEAR),full-image MAE (intensity),0.0001522590460004486,PASS
+Inverse Warping,T10_low_light,saved_camera_snapshot,1,warpPerspective(INTER_LINEAR),full-image MAE (intensity),6.70352590998812e-05,PASS
+NCC,computer_vision,development,100,matchTemplate(TM_CCOEFF_NORMED),NCC score MAE,3.7021550628788226e-08,PASS
+NCC,nature,development,121,matchTemplate(TM_CCOEFF_NORMED),NCC score MAE,3.3802056057301294e-08,PASS
+NCC,card_games,development,225,matchTemplate(TM_CCOEFF_NORMED),NCC score MAE,3.266096248263866e-08,PASS
+NCC,board_games,holdout,100,matchTemplate(TM_CCOEFF_NORMED),NCC score MAE,3.141017854909209e-08,PASS
+NCC,music,holdout,225,matchTemplate(TM_CCOEFF_NORMED),NCC score MAE,3.033199214086722e-08,PASS
+Morphology,computer_vision,development,100,erode/dilate/morphologyEx,pixel agreement,1.0,PASS
+Connected Components,computer_vision,development,100,connectedComponentsWithStats,partition/statistics equivalence,1.0,PASS
+Morphology,nature,development,121,erode/dilate/morphologyEx,pixel agreement,1.0,PASS
+Connected Components,nature,development,121,connectedComponentsWithStats,partition/statistics equivalence,1.0,PASS
+Morphology,card_games,development,225,erode/dilate/morphologyEx,pixel agreement,1.0,PASS
+Connected Components,card_games,development,225,connectedComponentsWithStats,partition/statistics equivalence,1.0,PASS
+Morphology,board_games,holdout,100,erode/dilate/morphologyEx,pixel agreement,1.0,PASS
+Connected Components,board_games,holdout,100,connectedComponentsWithStats,partition/statistics equivalence,1.0,PASS
+Morphology,music,holdout,225,erode/dilate/morphologyEx,pixel agreement,1.0,PASS
+Connected Components,music,holdout,225,connectedComponentsWithStats,partition/statistics equivalence,1.0,PASS

@@ -1,0 +1,1507 @@
+{
+  "metadata": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "opencv": "5.0.0",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "warmup_runs": 2,
+    "timed_runs": 7,
+    "acceptance": {
+      "synthetic_identity_exact": true,
+      "synthetic_fractional_float_abs_error_max": 1e-10,
+      "opencv_real_image_full_mae_intensity": 1.0,
+      "opencv_real_image_p99_abs_difference_intensity": 3.0,
+      "opencv_real_image_max_abs_difference_intensity": 8.0
+    },
+    "note": "OpenCV INTER_LINEAR uses quantized interpolation weights; full-image and interior metrics are both reported."
+  },
+  "t3_project_images": {
+    "nature": {
+      "dataset": "nature",
+      "split": "development",
+      "rows": 11,
+      "cols": 11,
+      "quarter_turns_ccw_applied": 3,
+      "source_height": 2048,
+      "source_width": 1536,
+      "mae_full_intensity": 0.00017909138407278834,
+      "rmse_full_intensity": 0.0009612145379740239,
+      "max_abs_difference_intensity": 0.028301239013671875,
+      "p99_abs_difference_intensity": 0.004893417358398397,
+      "psnr_full_db": 108.47439699454476,
+      "interior_pixel_count": 278784,
+      "mae_interior_intensity": 0.00017909138407278834,
+      "rmse_interior_intensity": 0.0009612145379740239,
+      "psnr_interior_db": 108.47439699454476,
+      "support_pixel_count": 278784,
+      "output_width": 528,
+      "output_height": 528,
+      "channels": 3,
+      "dtype": "float32",
+      "source_bytes": 37748736,
+      "scratch_output_bytes": 3345408,
+      "opencv_output_bytes": 3345408,
+      "numpy_median_ms": 109.6008000022266,
+      "opencv_median_ms": 1.167000002169516,
+      "numpy_over_opencv_time_ratio": 93.91670933887987,
+      "acceptance_status": "PASS",
+      "source_image": "data\\T3\\raw\\nature.webp",
+      "manual_source_corners_xy_upright": [
+        [
+          413.0,
+          591.0
+        ],
+        [
+          1165.0,
+          612.0
+        ],
+        [
+          1163.0,
+          1337.0
+        ],
+        [
+          393.0,
+          1328.0
+        ]
+      ],
+      "destination_corners_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          527.0,
+          0.0
+        ],
+        [
+          527.0,
+          527.0
+        ],
+        [
+          0.0,
+          527.0
+        ]
+      ],
+      "homography_source_to_destination": [
+        [
+          -0.0013327194637499107,
+          -3.6166064145180364e-05,
+          0.5717872824385144
+        ],
+        [
+          3.953640606365492e-05,
+          -0.0014157798742794625,
+          0.8203973699948726
+        ],
+        [
+          4.434027456606027e-08,
+          -6.152777053814794e-08,
+          -0.0019171599140287328
+        ]
+      ],
+      "numpy_timing": {
+        "mean_ms": 111.39862857193553,
+        "median_ms": 109.6008000022266,
+        "std_ms": 3.2242160812342897,
+        "p95_ms": 116.15046999795595,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_timing": {
+        "mean_ms": 1.2082142846858395,
+        "median_ms": 1.167000002169516,
+        "std_ms": 0.16755845270037983,
+        "p95_ms": 1.4531699947838204,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_interpolation_note": "INTER_LINEAR uses quantized interpolation weights; small differences from exact float64 bilinear weights are expected."
+    },
+    "board_games": {
+      "dataset": "board_games",
+      "split": "holdout",
+      "rows": 10,
+      "cols": 10,
+      "quarter_turns_ccw_applied": 0,
+      "source_height": 2048,
+      "source_width": 1536,
+      "mae_full_intensity": 0.00017669460149826827,
+      "rmse_full_intensity": 0.0007901257049873909,
+      "max_abs_difference_intensity": 0.02106475830078125,
+      "p99_abs_difference_intensity": 0.004091911315917981,
+      "psnr_full_db": 110.17687979199918,
+      "interior_pixel_count": 230400,
+      "mae_interior_intensity": 0.00017669460149826827,
+      "rmse_interior_intensity": 0.0007901257049873909,
+      "psnr_interior_db": 110.17687979199918,
+      "support_pixel_count": 230400,
+      "output_width": 480,
+      "output_height": 480,
+      "channels": 3,
+      "dtype": "float32",
+      "source_bytes": 37748736,
+      "scratch_output_bytes": 2764800,
+      "opencv_output_bytes": 2764800,
+      "numpy_median_ms": 89.33650000108173,
+      "opencv_median_ms": 1.073200000973884,
+      "numpy_over_opencv_time_ratio": 83.24310465897558,
+      "acceptance_status": "PASS",
+      "source_image": "data\\T3\\raw\\board_games.webp",
+      "manual_source_corners_xy_upright": [
+        [
+          304.0,
+          711.0
+        ],
+        [
+          1214.0,
+          733.0
+        ],
+        [
+          1212.0,
+          1481.0
+        ],
+        [
+          282.0,
+          1468.0
+        ]
+      ],
+      "destination_corners_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          479.0,
+          0.0
+        ],
+        [
+          479.0,
+          479.0
+        ],
+        [
+          0.0,
+          479.0
+        ]
+      ],
+      "homography_source_to_destination": [
+        [
+          -0.001071303421346579,
+          -3.113431343411387e-05,
+          0.347812736941015
+        ],
+        [
+          3.2212427377899735e-05,
+          -0.001332423132449473,
+          0.9375602692486938
+        ],
+        [
+          2.91895728022236e-08,
+          -5.8940461956391977e-08,
+          -0.0020289155976341206
+        ]
+      ],
+      "numpy_timing": {
+        "mean_ms": 88.31865714351547,
+        "median_ms": 89.33650000108173,
+        "std_ms": 2.4389535084409055,
+        "p95_ms": 90.5733199993847,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_timing": {
+        "mean_ms": 1.0884142861219257,
+        "median_ms": 1.073200000973884,
+        "std_ms": 0.14958204045228016,
+        "p95_ms": 1.3239699983387252,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_interpolation_note": "INTER_LINEAR uses quantized interpolation weights; small differences from exact float64 bilinear weights are expected."
+    },
+    "card_games": {
+      "dataset": "card_games",
+      "split": "development",
+      "rows": 15,
+      "cols": 15,
+      "quarter_turns_ccw_applied": 3,
+      "source_height": 2048,
+      "source_width": 1536,
+      "mae_full_intensity": 0.0004328521820927353,
+      "rmse_full_intensity": 0.0012042816861914248,
+      "max_abs_difference_intensity": 0.0262298583984375,
+      "p99_abs_difference_intensity": 0.00588226318359375,
+      "psnr_full_db": 106.51624196907754,
+      "interior_pixel_count": 518400,
+      "mae_interior_intensity": 0.0004328521820927353,
+      "rmse_interior_intensity": 0.0012042816861914248,
+      "psnr_interior_db": 106.51624196907754,
+      "support_pixel_count": 518400,
+      "output_width": 720,
+      "output_height": 720,
+      "channels": 3,
+      "dtype": "float32",
+      "source_bytes": 37748736,
+      "scratch_output_bytes": 6220800,
+      "opencv_output_bytes": 6220800,
+      "numpy_median_ms": 199.1072999953758,
+      "opencv_median_ms": 1.6975999969872646,
+      "numpy_over_opencv_time_ratio": 117.28752376810324,
+      "acceptance_status": "PASS",
+      "source_image": "data\\T3\\raw\\card_games.webp",
+      "manual_source_corners_xy_upright": [
+        [
+          453.0,
+          593.0
+        ],
+        [
+          1093.0,
+          612.0
+        ],
+        [
+          1084.0,
+          1244.0
+        ],
+        [
+          438.0,
+          1240.0
+        ]
+      ],
+      "destination_corners_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          719.0,
+          0.0
+        ],
+        [
+          719.0,
+          719.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "homography_source_to_destination": [
+        [
+          -0.0013261778516595562,
+          -3.0746008925646375e-05,
+          0.618990950094687
+        ],
+        [
+          4.023181370600251e-05,
+          -0.0013551768827285155,
+          0.7853948798491909
+        ],
+        [
+          4.438282584810767e-08,
+          -1.5863883800481513e-08,
+          -0.0012200785039937693
+        ]
+      ],
+      "numpy_timing": {
+        "mean_ms": 199.734757142973,
+        "median_ms": 199.1072999953758,
+        "std_ms": 9.575224219620774,
+        "p95_ms": 211.34565999745973,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_timing": {
+        "mean_ms": 1.7236428570218518,
+        "median_ms": 1.6975999969872646,
+        "std_ms": 0.11214040860958646,
+        "p95_ms": 1.888280001730891,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_interpolation_note": "INTER_LINEAR uses quantized interpolation weights; small differences from exact float64 bilinear weights are expected."
+    },
+    "music": {
+      "dataset": "music",
+      "split": "holdout",
+      "rows": 15,
+      "cols": 15,
+      "quarter_turns_ccw_applied": 1,
+      "source_height": 2048,
+      "source_width": 1536,
+      "mae_full_intensity": 0.00018640151576986038,
+      "rmse_full_intensity": 0.0008204788255964302,
+      "max_abs_difference_intensity": 0.02565765380859375,
+      "p99_abs_difference_intensity": 0.004118614196777356,
+      "psnr_full_db": 109.84945605800321,
+      "interior_pixel_count": 518400,
+      "mae_interior_intensity": 0.00018640151576986038,
+      "rmse_interior_intensity": 0.0008204788255964302,
+      "psnr_interior_db": 109.84945605800321,
+      "support_pixel_count": 518400,
+      "output_width": 720,
+      "output_height": 720,
+      "channels": 3,
+      "dtype": "float32",
+      "source_bytes": 37748736,
+      "scratch_output_bytes": 6220800,
+      "opencv_output_bytes": 6220800,
+      "numpy_median_ms": 195.36209999932908,
+      "opencv_median_ms": 1.666500000283122,
+      "numpy_over_opencv_time_ratio": 117.22898287797118,
+      "acceptance_status": "PASS",
+      "source_image": "data\\T3\\raw\\music.webp",
+      "manual_source_corners_xy_upright": [
+        [
+          379.0,
+          457.0
+        ],
+        [
+          1233.0,
+          461.0
+        ],
+        [
+          1233.0,
+          1319.0
+        ],
+        [
+          366.0,
+          1313.0
+        ]
+      ],
+      "destination_corners_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          719.0,
+          0.0
+        ],
+        [
+          719.0,
+          719.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "homography_source_to_destination": [
+        [
+          -0.001665284575932734,
+          -2.529053678402457e-05,
+          0.6427006295888047
+        ],
+        [
+          7.882573549698554e-06,
+          -0.001682929452860588,
+          0.7661112645819529
+        ],
+        [
+          -4.991621755948427e-09,
+          -3.5174599143288365e-08,
+          -0.0019557302434990557
+        ]
+      ],
+      "numpy_timing": {
+        "mean_ms": 194.38371428571241,
+        "median_ms": 195.36209999932908,
+        "std_ms": 8.819607596609746,
+        "p95_ms": 207.79288999838172,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_timing": {
+        "mean_ms": 1.7028999999248688,
+        "median_ms": 1.666500000283122,
+        "std_ms": 0.10320282428842849,
+        "p95_ms": 1.8587600003229454,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_interpolation_note": "INTER_LINEAR uses quantized interpolation weights; small differences from exact float64 bilinear weights are expected."
+    },
+    "computer_vision": {
+      "dataset": "computer_vision",
+      "split": "development",
+      "rows": 10,
+      "cols": 10,
+      "quarter_turns_ccw_applied": 3,
+      "source_height": 2048,
+      "source_width": 1536,
+      "mae_full_intensity": 0.00017994952215640632,
+      "rmse_full_intensity": 0.0008288531723412961,
+      "max_abs_difference_intensity": 0.01947021484375,
+      "p99_abs_difference_intensity": 0.0042877197265625,
+      "psnr_full_db": 109.76125152818277,
+      "interior_pixel_count": 230400,
+      "mae_interior_intensity": 0.00017994952215640632,
+      "rmse_interior_intensity": 0.0008288531723412961,
+      "psnr_interior_db": 109.76125152818277,
+      "support_pixel_count": 230400,
+      "output_width": 480,
+      "output_height": 480,
+      "channels": 3,
+      "dtype": "float32",
+      "source_bytes": 37748736,
+      "scratch_output_bytes": 2764800,
+      "opencv_output_bytes": 2764800,
+      "numpy_median_ms": 79.33350000530481,
+      "opencv_median_ms": 0.9656999973230995,
+      "numpy_over_opencv_time_ratio": 82.15128945346964,
+      "acceptance_status": "PASS",
+      "source_image": "data\\T3\\raw\\computer_vision.webp",
+      "manual_source_corners_xy_upright": [
+        [
+          364.0,
+          509.0
+        ],
+        [
+          1212.0,
+          520.0
+        ],
+        [
+          1216.0,
+          1365.0
+        ],
+        [
+          354.0,
+          1365.0
+        ]
+      ],
+      "destination_corners_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          479.0,
+          0.0
+        ],
+        [
+          479.0,
+          479.0
+        ],
+        [
+          0.0,
+          479.0
+        ]
+      ],
+      "homography_source_to_destination": [
+        [
+          -0.0015781244242437725,
+          -1.843603299350223e-05,
+          0.5838212312184256
+        ],
+        [
+          2.0884077662856698e-05,
+          -0.0016099725325547734,
+          0.8118742148010998
+        ],
+        [
+          4.359932706233189e-08,
+          -5.429082256460161e-08,
+          -0.0028188748479428807
+        ]
+      ],
+      "numpy_timing": {
+        "mean_ms": 79.66187142925004,
+        "median_ms": 79.33350000530481,
+        "std_ms": 0.9941486954567242,
+        "p95_ms": 80.8956599990779,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_timing": {
+        "mean_ms": 1.022042857325037,
+        "median_ms": 0.9656999973230995,
+        "std_ms": 0.09192156322897303,
+        "p95_ms": 1.1675699992338195,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_interpolation_note": "INTER_LINEAR uses quantized interpolation weights; small differences from exact float64 bilinear weights are expected."
+    }
+  },
+  "saved_live_camera_snapshots": {
+    "T01_baseline_front": {
+      "dataset": "T01_baseline_front",
+      "split": "saved_live_camera_snapshot",
+      "source_height": 720,
+      "source_width": 1280,
+      "mae_full_intensity": 0.00012552627820494106,
+      "rmse_full_intensity": 0.0006468987541788241,
+      "max_abs_difference_intensity": 0.03460693359375,
+      "p99_abs_difference_intensity": 0.0021540323893229165,
+      "psnr_full_db": 111.91407731345576,
+      "interior_pixel_count": 895923,
+      "mae_interior_intensity": 0.00010904465506172612,
+      "rmse_interior_intensity": 0.0003987596066571327,
+      "psnr_interior_db": 116.11658043004893,
+      "support_pixel_count": 899819,
+      "output_width": 1280,
+      "output_height": 720,
+      "channels": 3,
+      "dtype": "float32",
+      "source_bytes": 11059200,
+      "scratch_output_bytes": 11059200,
+      "opencv_output_bytes": 11059200,
+      "numpy_median_ms": 347.2528999991482,
+      "opencv_median_ms": 2.5774999958230183,
+      "numpy_over_opencv_time_ratio": 134.7246946893854,
+      "acceptance_status": "PASS",
+      "source_image": "data\\snapshots\\live_testing\\run_20261215_104936\\T01_baseline_front.jpg",
+      "source_corners_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1279.0,
+          0.0
+        ],
+        [
+          1279.0,
+          719.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "destination_corners_xy": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          1262.0,
+          0.0
+        ],
+        [
+          1279.0,
+          706.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "homography_source_to_destination": [
+        [
+          0.06775027862237451,
+          -0.0011492440551331355,
+          0.8263064756407248
+        ],
+        [
+          -0.00043070444390969125,
+          0.06652530835521062,
+          0.5508709837604765
+        ],
+        [
+          3.587236620342683e-07,
+          -2.179974842040569e-06,
+          0.06885887297005985
+        ]
+      ],
+      "numpy_timing": {
+        "mean_ms": 343.0133428576352,
+        "median_ms": 347.2528999991482,
+        "std_ms": 12.52852270666362,
+        "p95_ms": 357.9782400003751,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_timing": {
+        "mean_ms": 2.565228572556017,
+        "median_ms": 2.5774999958230183,
+        "std_ms": 0.12962199625532422,
+        "p95_ms": 2.7532500003871974,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "interpretation": "Controlled mild projective warp on a saved live-camera frame. This tests real image interpolation, not grid-detection accuracy; no manual grid-corner ground truth is claimed."
+    },
+    "T02_clockwise_10": {
+      "dataset": "T02_clockwise_10",
+      "split": "saved_live_camera_snapshot",
+      "source_height": 720,
+      "source_width": 1280,
+      "mae_full_intensity": 0.00014090898911574723,
+      "rmse_full_intensity": 0.0006631844287879524,
+      "max_abs_difference_intensity": 0.0342559814453125,
+      "p99_abs_difference_intensity": 0.002349853515625,
+      "psnr_full_db": 111.69811719543603,
+      "interior_pixel_count": 895923,
+      "mae_interior_intensity": 0.00012518064123786325,
+      "rmse_interior_intensity": 0.00043371980939823767,
+      "psnr_interior_db": 115.3866184437359,
+      "support_pixel_count": 899819,
+      "output_width": 1280,
+      "output_height": 720,
+      "channels": 3,
+      "dtype": "float32",
+      "source_bytes": 11059200,
+      "scratch_output_bytes": 11059200,
+      "opencv_output_bytes": 11059200,
+      "numpy_median_ms": 406.45810000569327,
+      "opencv_median_ms": 3.0734000029042363,
+      "numpy_over_opencv_time_ratio": 132.25030898080533,
+      "acceptance_status": "PASS",
+      "source_image": "data\\snapshots\\live_testing\\run_20261215_104936\\T02_clockwise_10.jpg",
+      "source_corners_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1279.0,
+          0.0
+        ],
+        [
+          1279.0,
+          719.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "destination_corners_xy": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          1262.0,
+          0.0
+        ],
+        [
+          1279.0,
+          706.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "homography_source_to_destination": [
+        [
+          0.06775027862237451,
+          -0.0011492440551331355,
+          0.8263064756407248
+        ],
+        [
+          -0.00043070444390969125,
+          0.06652530835521062,
+          0.5508709837604765
+        ],
+        [
+          3.587236620342683e-07,
+          -2.179974842040569e-06,
+          0.06885887297005985
+        ]
+      ],
+      "numpy_timing": {
+        "mean_ms": 402.9758999999363,
+        "median_ms": 406.45810000569327,
+        "std_ms": 7.632942914386468,
+        "p95_ms": 410.3817999981402,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_timing": {
+        "mean_ms": 3.119571427565201,
+        "median_ms": 3.0734000029042363,
+        "std_ms": 0.2751302068997242,
+        "p95_ms": 3.5015299981751014,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "interpretation": "Controlled mild projective warp on a saved live-camera frame. This tests real image interpolation, not grid-detection accuracy; no manual grid-corner ground truth is claimed."
+    },
+    "T03_counterclockwise_10": {
+      "dataset": "T03_counterclockwise_10",
+      "split": "saved_live_camera_snapshot",
+      "source_height": 720,
+      "source_width": 1280,
+      "mae_full_intensity": 0.00014401622197856003,
+      "rmse_full_intensity": 0.0006717996368374349,
+      "max_abs_difference_intensity": 0.0360260009765625,
+      "p99_abs_difference_intensity": 0.0023956298828125,
+      "psnr_full_db": 111.5860083139976,
+      "interior_pixel_count": 895923,
+      "mae_interior_intensity": 0.00012810634463619982,
+      "rmse_interior_intensity": 0.0004393331300405318,
+      "psnr_interior_db": 115.27492451713691,
+      "support_pixel_count": 899819,
+      "output_width": 1280,
+      "output_height": 720,
+      "channels": 3,
+      "dtype": "float32",
+      "source_bytes": 11059200,
+      "scratch_output_bytes": 11059200,
+      "opencv_output_bytes": 11059200,
+      "numpy_median_ms": 395.1398999997764,
+      "opencv_median_ms": 2.656999997270759,
+      "numpy_over_opencv_time_ratio": 148.71656018278497,
+      "acceptance_status": "PASS",
+      "source_image": "data\\snapshots\\live_testing\\run_20261215_104936\\T03_counterclockwise_10.jpg",
+      "source_corners_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1279.0,
+          0.0
+        ],
+        [
+          1279.0,
+          719.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "destination_corners_xy": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          1262.0,
+          0.0
+        ],
+        [
+          1279.0,
+          706.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "homography_source_to_destination": [
+        [
+          0.06775027862237451,
+          -0.0011492440551331355,
+          0.8263064756407248
+        ],
+        [
+          -0.00043070444390969125,
+          0.06652530835521062,
+          0.5508709837604765
+        ],
+        [
+          3.587236620342683e-07,
+          -2.179974842040569e-06,
+          0.06885887297005985
+        ]
+      ],
+      "numpy_timing": {
+        "mean_ms": 382.5698000000557,
+        "median_ms": 395.1398999997764,
+        "std_ms": 25.162706777984937,
+        "p95_ms": 405.96933999768225,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_timing": {
+        "mean_ms": 2.626399998137328,
+        "median_ms": 2.656999997270759,
+        "std_ms": 0.13077197135389312,
+        "p95_ms": 2.797509996162262,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "interpretation": "Controlled mild projective warp on a saved live-camera frame. This tests real image interpolation, not grid-detection accuracy; no manual grid-corner ground truth is claimed."
+    },
+    "T04_clockwise_20": {
+      "dataset": "T04_clockwise_20",
+      "split": "saved_live_camera_snapshot",
+      "source_height": 720,
+      "source_width": 1280,
+      "mae_full_intensity": 0.00013274315383232196,
+      "rmse_full_intensity": 0.0006497792369452986,
+      "max_abs_difference_intensity": 0.03582763671875,
+      "p99_abs_difference_intensity": 0.002197265625,
+      "psnr_full_db": 111.87548701310284,
+      "interior_pixel_count": 895923,
+      "mae_interior_intensity": 0.00011660779203910043,
+      "rmse_interior_intensity": 0.00040286910546254466,
+      "psnr_interior_db": 116.02752432403328,
+      "support_pixel_count": 899819,
+      "output_width": 1280,
+      "output_height": 720,
+      "channels": 3,
+      "dtype": "float32",
+      "source_bytes": 11059200,
+      "scratch_output_bytes": 11059200,
+      "opencv_output_bytes": 11059200,
+      "numpy_median_ms": 346.8141999983345,
+      "opencv_median_ms": 2.4773000041022897,
+      "numpy_over_opencv_time_ratio": 139.9968511783098,
+      "acceptance_status": "PASS",
+      "source_image": "data\\snapshots\\live_testing\\run_20261215_104936\\T04_clockwise_20.jpg",
+      "source_corners_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1279.0,
+          0.0
+        ],
+        [
+          1279.0,
+          719.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "destination_corners_xy": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          1262.0,
+          0.0
+        ],
+        [
+          1279.0,
+          706.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "homography_source_to_destination": [
+        [
+          0.06775027862237451,
+          -0.0011492440551331355,
+          0.8263064756407248
+        ],
+        [
+          -0.00043070444390969125,
+          0.06652530835521062,
+          0.5508709837604765
+        ],
+        [
+          3.587236620342683e-07,
+          -2.179974842040569e-06,
+          0.06885887297005985
+        ]
+      ],
+      "numpy_timing": {
+        "mean_ms": 350.5708857150499,
+        "median_ms": 346.8141999983345,
+        "std_ms": 7.482448441328569,
+        "p95_ms": 361.43660000234377,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_timing": {
+        "mean_ms": 2.5014857154539123,
+        "median_ms": 2.4773000041022897,
+        "std_ms": 0.12670395967047426,
+        "p95_ms": 2.7061600056185853,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "interpretation": "Controlled mild projective warp on a saved live-camera frame. This tests real image interpolation, not grid-detection accuracy; no manual grid-corner ground truth is claimed."
+    },
+    "T05_counterclockwise_20": {
+      "dataset": "T05_counterclockwise_20",
+      "split": "saved_live_camera_snapshot",
+      "source_height": 720,
+      "source_width": 1280,
+      "mae_full_intensity": 0.00012834634364640739,
+      "rmse_full_intensity": 0.0006405681245109741,
+      "max_abs_difference_intensity": 0.0356597900390625,
+      "p99_abs_difference_intensity": 0.002105712890625,
+      "psnr_full_db": 111.99949713234525,
+      "interior_pixel_count": 895923,
+      "mae_interior_intensity": 0.00011195640145456375,
+      "rmse_interior_intensity": 0.00038502614359560026,
+      "psnr_interior_db": 116.42099921934941,
+      "support_pixel_count": 899819,
+      "output_width": 1280,
+      "output_height": 720,
+      "channels": 3,
+      "dtype": "float32",
+      "source_bytes": 11059200,
+      "scratch_output_bytes": 11059200,
+      "opencv_output_bytes": 11059200,
+      "numpy_median_ms": 379.02439999743365,
+      "opencv_median_ms": 3.2576000012340955,
+      "numpy_over_opencv_time_ratio": 116.35081036770802,
+      "acceptance_status": "PASS",
+      "source_image": "data\\snapshots\\live_testing\\run_20261215_104936\\T05_counterclockwise_20.jpg",
+      "source_corners_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1279.0,
+          0.0
+        ],
+        [
+          1279.0,
+          719.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "destination_corners_xy": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          1262.0,
+          0.0
+        ],
+        [
+          1279.0,
+          706.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "homography_source_to_destination": [
+        [
+          0.06775027862237451,
+          -0.0011492440551331355,
+          0.8263064756407248
+        ],
+        [
+          -0.00043070444390969125,
+          0.06652530835521062,
+          0.5508709837604765
+        ],
+        [
+          3.587236620342683e-07,
+          -2.179974842040569e-06,
+          0.06885887297005985
+        ]
+      ],
+      "numpy_timing": {
+        "mean_ms": 373.746185714221,
+        "median_ms": 379.02439999743365,
+        "std_ms": 28.891217638970925,
+        "p95_ms": 416.43112000019755,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_timing": {
+        "mean_ms": 3.5492285720205734,
+        "median_ms": 3.2576000012340955,
+        "std_ms": 0.6213332243172048,
+        "p95_ms": 4.451459998381324,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "interpretation": "Controlled mild projective warp on a saved live-camera frame. This tests real image interpolation, not grid-detection accuracy; no manual grid-corner ground truth is claimed."
+    },
+    "T06_far_distance": {
+      "dataset": "T06_far_distance",
+      "split": "saved_live_camera_snapshot",
+      "source_height": 720,
+      "source_width": 1280,
+      "mae_full_intensity": 0.00011465238389313279,
+      "rmse_full_intensity": 0.0005821370849086112,
+      "max_abs_difference_intensity": 0.03460693359375,
+      "p99_abs_difference_intensity": 0.00188446044921875,
+      "psnr_full_db": 112.83029827276147,
+      "interior_pixel_count": 895923,
+      "mae_interior_intensity": 9.96861741718493e-05,
+      "rmse_interior_intensity": 0.0003437888970717344,
+      "psnr_interior_db": 117.40496667465098,
+      "support_pixel_count": 899819,
+      "output_width": 1280,
+      "output_height": 720,
+      "channels": 3,
+      "dtype": "float32",
+      "source_bytes": 11059200,
+      "scratch_output_bytes": 11059200,
+      "opencv_output_bytes": 11059200,
+      "numpy_median_ms": 391.0498999975971,
+      "opencv_median_ms": 2.632299998367671,
+      "numpy_over_opencv_time_ratio": 148.5582571287821,
+      "acceptance_status": "PASS",
+      "source_image": "data\\snapshots\\live_testing\\run_20261215_104936\\T06_far_distance.jpg",
+      "source_corners_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1279.0,
+          0.0
+        ],
+        [
+          1279.0,
+          719.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "destination_corners_xy": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          1262.0,
+          0.0
+        ],
+        [
+          1279.0,
+          706.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "homography_source_to_destination": [
+        [
+          0.06775027862237451,
+          -0.0011492440551331355,
+          0.8263064756407248
+        ],
+        [
+          -0.00043070444390969125,
+          0.06652530835521062,
+          0.5508709837604765
+        ],
+        [
+          3.587236620342683e-07,
+          -2.179974842040569e-06,
+          0.06885887297005985
+        ]
+      ],
+      "numpy_timing": {
+        "mean_ms": 396.06174285914415,
+        "median_ms": 391.0498999975971,
+        "std_ms": 39.28127083714531,
+        "p95_ms": 455.76093000345276,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_timing": {
+        "mean_ms": 2.613071428121267,
+        "median_ms": 2.632299998367671,
+        "std_ms": 0.08001261664108837,
+        "p95_ms": 2.727959996991558,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "interpretation": "Controlled mild projective warp on a saved live-camera frame. This tests real image interpolation, not grid-detection accuracy; no manual grid-corner ground truth is claimed."
+    },
+    "T07_near_distance": {
+      "dataset": "T07_near_distance",
+      "split": "saved_live_camera_snapshot",
+      "source_height": 720,
+      "source_width": 1280,
+      "mae_full_intensity": 0.00014395622662269255,
+      "rmse_full_intensity": 0.0006693815703561404,
+      "max_abs_difference_intensity": 0.0337371826171875,
+      "p99_abs_difference_intensity": 0.0024566650390625,
+      "psnr_full_db": 111.61732858785595,
+      "interior_pixel_count": 895923,
+      "mae_interior_intensity": 0.00012867384315749336,
+      "rmse_interior_intensity": 0.0004550972092810728,
+      "psnr_interior_db": 114.96872016146256,
+      "support_pixel_count": 899819,
+      "output_width": 1280,
+      "output_height": 720,
+      "channels": 3,
+      "dtype": "float32",
+      "source_bytes": 11059200,
+      "scratch_output_bytes": 11059200,
+      "opencv_output_bytes": 11059200,
+      "numpy_median_ms": 364.1754000054789,
+      "opencv_median_ms": 2.8901999976369552,
+      "numpy_over_opencv_time_ratio": 126.00352927244857,
+      "acceptance_status": "PASS",
+      "source_image": "data\\snapshots\\live_testing\\run_20261215_104936\\T07_near_distance.jpg",
+      "source_corners_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1279.0,
+          0.0
+        ],
+        [
+          1279.0,
+          719.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "destination_corners_xy": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          1262.0,
+          0.0
+        ],
+        [
+          1279.0,
+          706.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "homography_source_to_destination": [
+        [
+          0.06775027862237451,
+          -0.0011492440551331355,
+          0.8263064756407248
+        ],
+        [
+          -0.00043070444390969125,
+          0.06652530835521062,
+          0.5508709837604765
+        ],
+        [
+          3.587236620342683e-07,
+          -2.179974842040569e-06,
+          0.06885887297005985
+        ]
+      ],
+      "numpy_timing": {
+        "mean_ms": 366.168928571694,
+        "median_ms": 364.1754000054789,
+        "std_ms": 20.439685354013445,
+        "p95_ms": 397.6024600000528,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_timing": {
+        "mean_ms": 2.991157140058931,
+        "median_ms": 2.8901999976369552,
+        "std_ms": 0.24340715965059606,
+        "p95_ms": 3.3460599966929294,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "interpretation": "Controlled mild projective warp on a saved live-camera frame. This tests real image interpolation, not grid-detection accuracy; no manual grid-corner ground truth is claimed."
+    },
+    "T08_left_shadow": {
+      "dataset": "T08_left_shadow",
+      "split": "saved_live_camera_snapshot",
+      "source_height": 720,
+      "source_width": 1280,
+      "mae_full_intensity": 0.00012217446265855902,
+      "rmse_full_intensity": 0.0006038580201782399,
+      "max_abs_difference_intensity": 0.035308837890625,
+      "p99_abs_difference_intensity": 0.0021158854166666665,
+      "psnr_full_db": 112.51210683299404,
+      "interior_pixel_count": 895923,
+      "mae_interior_intensity": 0.00010771254396727547,
+      "rmse_interior_intensity": 0.000390868191049361,
+      "psnr_interior_db": 116.29019703113337,
+      "support_pixel_count": 899819,
+      "output_width": 1280,
+      "output_height": 720,
+      "channels": 3,
+      "dtype": "float32",
+      "source_bytes": 11059200,
+      "scratch_output_bytes": 11059200,
+      "opencv_output_bytes": 11059200,
+      "numpy_median_ms": 355.80949999712175,
+      "opencv_median_ms": 2.567200004705228,
+      "numpy_over_opencv_time_ratio": 138.59827802469042,
+      "acceptance_status": "PASS",
+      "source_image": "data\\snapshots\\live_testing\\run_20261215_104936\\T08_left_shadow.jpg",
+      "source_corners_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1279.0,
+          0.0
+        ],
+        [
+          1279.0,
+          719.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "destination_corners_xy": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          1262.0,
+          0.0
+        ],
+        [
+          1279.0,
+          706.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "homography_source_to_destination": [
+        [
+          0.06775027862237451,
+          -0.0011492440551331355,
+          0.8263064756407248
+        ],
+        [
+          -0.00043070444390969125,
+          0.06652530835521062,
+          0.5508709837604765
+        ],
+        [
+          3.587236620342683e-07,
+          -2.179974842040569e-06,
+          0.06885887297005985
+        ]
+      ],
+      "numpy_timing": {
+        "mean_ms": 360.5466428572462,
+        "median_ms": 355.80949999712175,
+        "std_ms": 12.557802123945459,
+        "p95_ms": 379.27711000156705,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_timing": {
+        "mean_ms": 2.6696857166825794,
+        "median_ms": 2.567200004705228,
+        "std_ms": 0.14565735288669635,
+        "p95_ms": 2.899110004364047,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "interpretation": "Controlled mild projective warp on a saved live-camera frame. This tests real image interpolation, not grid-detection accuracy; no manual grid-corner ground truth is claimed."
+    },
+    "T09_right_shadow": {
+      "dataset": "T09_right_shadow",
+      "split": "saved_live_camera_snapshot",
+      "source_height": 720,
+      "source_width": 1280,
+      "mae_full_intensity": 0.0001522590460004486,
+      "rmse_full_intensity": 0.0006837732726042182,
+      "max_abs_difference_intensity": 0.035675048828125,
+      "p99_abs_difference_intensity": 0.002471923828125,
+      "psnr_full_db": 111.43256118772612,
+      "interior_pixel_count": 895923,
+      "mae_interior_intensity": 0.0001365855352398205,
+      "rmse_interior_intensity": 0.0004584624848421049,
+      "psnr_interior_db": 114.90472753015663,
+      "support_pixel_count": 899819,
+      "output_width": 1280,
+      "output_height": 720,
+      "channels": 3,
+      "dtype": "float32",
+      "source_bytes": 11059200,
+      "scratch_output_bytes": 11059200,
+      "opencv_output_bytes": 11059200,
+      "numpy_median_ms": 350.0733000037144,
+      "opencv_median_ms": 2.92279999848688,
+      "numpy_over_opencv_time_ratio": 119.77326542525856,
+      "acceptance_status": "PASS",
+      "source_image": "data\\snapshots\\live_testing\\run_20261215_104936\\T09_right_shadow.jpg",
+      "source_corners_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1279.0,
+          0.0
+        ],
+        [
+          1279.0,
+          719.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "destination_corners_xy": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          1262.0,
+          0.0
+        ],
+        [
+          1279.0,
+          706.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "homography_source_to_destination": [
+        [
+          0.06775027862237451,
+          -0.0011492440551331355,
+          0.8263064756407248
+        ],
+        [
+          -0.00043070444390969125,
+          0.06652530835521062,
+          0.5508709837604765
+        ],
+        [
+          3.587236620342683e-07,
+          -2.179974842040569e-06,
+          0.06885887297005985
+        ]
+      ],
+      "numpy_timing": {
+        "mean_ms": 353.9667142873181,
+        "median_ms": 350.0733000037144,
+        "std_ms": 12.729972603904685,
+        "p95_ms": 375.5076200031908,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_timing": {
+        "mean_ms": 3.01567142949872,
+        "median_ms": 2.92279999848688,
+        "std_ms": 0.18558424938967794,
+        "p95_ms": 3.315740001562517,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "interpretation": "Controlled mild projective warp on a saved live-camera frame. This tests real image interpolation, not grid-detection accuracy; no manual grid-corner ground truth is claimed."
+    },
+    "T10_low_light": {
+      "dataset": "T10_low_light",
+      "split": "saved_live_camera_snapshot",
+      "source_height": 720,
+      "source_width": 1280,
+      "mae_full_intensity": 6.70352590998812e-05,
+      "rmse_full_intensity": 0.00025974810405721203,
+      "max_abs_difference_intensity": 0.012584686279296875,
+      "p99_abs_difference_intensity": 0.00107574462890625,
+      "psnr_full_db": 119.8397558835555,
+      "interior_pixel_count": 895923,
+      "mae_interior_intensity": 6.281653516989802e-05,
+      "rmse_interior_intensity": 0.00020505328831124005,
+      "psnr_interior_db": 121.89346884491661,
+      "support_pixel_count": 899819,
+      "output_width": 1280,
+      "output_height": 720,
+      "channels": 3,
+      "dtype": "float32",
+      "source_bytes": 11059200,
+      "scratch_output_bytes": 11059200,
+      "opencv_output_bytes": 11059200,
+      "numpy_median_ms": 440.42650000483263,
+      "opencv_median_ms": 3.3078999986173585,
+      "numpy_over_opencv_time_ratio": 133.1438375370848,
+      "acceptance_status": "PASS",
+      "source_image": "data\\snapshots\\live_testing\\run_20261215_104936\\T10_low_light.jpg",
+      "source_corners_xy": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1279.0,
+          0.0
+        ],
+        [
+          1279.0,
+          719.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "destination_corners_xy": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          1262.0,
+          0.0
+        ],
+        [
+          1279.0,
+          706.0
+        ],
+        [
+          0.0,
+          719.0
+        ]
+      ],
+      "homography_source_to_destination": [
+        [
+          0.06775027862237451,
+          -0.0011492440551331355,
+          0.8263064756407248
+        ],
+        [
+          -0.00043070444390969125,
+          0.06652530835521062,
+          0.5508709837604765
+        ],
+        [
+          3.587236620342683e-07,
+          -2.179974842040569e-06,
+          0.06885887297005985
+        ]
+      ],
+      "numpy_timing": {
+        "mean_ms": 420.59854285824775,
+        "median_ms": 440.42650000483263,
+        "std_ms": 37.47693697081078,
+        "p95_ms": 451.2849299957452,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "opencv_timing": {
+        "mean_ms": 3.3579285705595145,
+        "median_ms": 3.3078999986173585,
+        "std_ms": 0.48721563332349527,
+        "p95_ms": 3.9799099977244623,
+        "runs": 7,
+        "warmup_runs": 2
+      },
+      "interpretation": "Controlled mild projective warp on a saved live-camera frame. This tests real image interpolation, not grid-detection accuracy; no manual grid-corner ground truth is claimed."
+    }
+  }
+}

@@ -1,0 +1,6 @@
+dataset,split,cells_total,cells_evaluated,cells_without_foreground,scratch_accuracy,scratch_vs_opencv_top1_agreement,ncc_score_mae_vs_opencv,ncc_score_max_abs_diff_vs_opencv
+computer_vision,development,100,100,0,1.0,1.0,3.7021550628788226e-08,2.829468288556569e-07
+nature,development,121,121,0,0.9752066115702479,1.0,3.3802056057301294e-08,2.2082186484917443e-07
+card_games,development,225,225,0,0.92,1.0,3.266096248263866e-08,2.852803949737748e-07
+board_games,holdout,100,100,0,0.92,1.0,3.141017854909209e-08,2.2815967981593133e-07
+music,holdout,225,225,0,0.9911111111111112,1.0,3.033199214086722e-08,2.3668177440150373e-07

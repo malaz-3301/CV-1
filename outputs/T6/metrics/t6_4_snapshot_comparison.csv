@@ -1,0 +1,11 @@
+filename,original_width,original_height,evaluation_width,evaluation_height,ccl_components_numpy,ccl_components_opencv,ccl_partition_equivalent,ccl_statistics_equivalent,morphology_all_pass,status
+T01_baseline_front.jpg,1280,720,640,360,137,137,True,True,True,PASS
+T02_clockwise_10.jpg,1280,720,640,360,185,185,True,True,True,PASS
+T03_counterclockwise_10.jpg,1280,720,640,360,182,182,True,True,True,PASS
+T04_clockwise_20.jpg,1280,720,640,360,204,204,True,True,True,PASS
+T05_counterclockwise_20.jpg,1280,720,640,360,174,174,True,True,True,PASS
+T06_far_distance.jpg,1280,720,640,360,262,262,True,True,True,PASS
+T07_near_distance.jpg,1280,720,640,360,124,124,True,True,True,PASS
+T08_left_shadow.jpg,1280,720,640,360,132,132,True,True,True,PASS
+T09_right_shadow.jpg,1280,720,640,360,130,130,True,True,True,PASS
+T10_low_light.jpg,1280,720,640,360,122,122,True,True,True,PASS

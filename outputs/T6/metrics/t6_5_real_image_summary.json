@@ -1,0 +1,88 @@
+{
+  "stage": "T6.5 Real-image Experiments and OpenCV Comparison \u2014 Consolidation",
+  "source_of_measurements": "Previously generated T6.1\u2013T6.4 stage JSON outputs; no metrics were manually edited or retuned.",
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "opencv": "5.0.0",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "warmup_runs": 2,
+    "timed_runs": 7,
+    "acceptance": {
+      "synthetic_identity_exact": true,
+      "synthetic_fractional_float_abs_error_max": 1e-10,
+      "opencv_real_image_full_mae_intensity": 1.0,
+      "opencv_real_image_p99_abs_difference_intensity": 3.0,
+      "opencv_real_image_max_abs_difference_intensity": 8.0
+    },
+    "note": "OpenCV INTER_LINEAR uses quantized interpolation weights; full-image and interior metrics are both reported."
+  },
+  "homography": {
+    "real_project_photos": 5,
+    "datasets": [
+      "nature",
+      "board_games",
+      "card_games",
+      "music",
+      "computer_vision"
+    ],
+    "max_scratch_vs_opencv_transfer_difference_px": 5.691442878088761e-13,
+    "minimum_condition_number_reduction_factor": 1029030.7318976311,
+    "controlled_ransac_outlier_ratio": 0.25,
+    "minimum_inlier_precision": 1.0,
+    "minimum_inlier_recall": 1.0,
+    "all_dlt_photo_comparisons_pass": true
+  },
+  "inverse_warping": {
+    "t3_real_photos": 5,
+    "saved_camera_snapshots": 10,
+    "total_real_images": 15,
+    "passed": 15,
+    "mae_full_min": 6.70352590998812e-05,
+    "mae_full_max": 0.0004328521820927353,
+    "max_pixel_difference_max": 0.0360260009765625
+  },
+  "ncc": {
+    "real_cells": 771,
+    "score_comparisons": 80184,
+    "scratch_opencv_top1_agreement": 1.0,
+    "recognition_accuracy": 0.959792477302205,
+    "correct_cells": 740,
+    "opencv_score_mae": 3.2563730857341516e-08,
+    "opencv_score_max_abs_difference": 2.852803949737748e-07
+  },
+  "morphology": {
+    "real_cells": 771,
+    "comparisons": 12336,
+    "passed": 12336,
+    "pixel_agreement_min": 1.0,
+    "iou_min": 1.0
+  },
+  "connected_components": {
+    "real_cells": 771,
+    "comparisons": 1542,
+    "passed": 1542,
+    "partition_equivalent_all": true,
+    "statistics_equivalent_all": true
+  },
+  "saved_camera_snapshots": {
+    "available": 10,
+    "inverse_warping_passed": 10,
+    "morphology_ccl_passed": 10,
+    "live_camera_reopened": false
+  },
+  "acceptance": {
+    "homography": "PASS",
+    "inverse_warping": "PASS",
+    "ncc_numeric_equivalence": "PASS",
+    "morphology": "PASS",
+    "connected_components": "PASS"
+  },
+  "caveats": [
+    "The T3 Development/Holdout split is preserved.",
+    "NCC recognition accuracy measures the existing template-matching baseline, not a guarantee of correct recognition.",
+    "Homography RANSAC robustness metrics use controlled correspondences with 25% simulated outliers; they are not claimed as naturally detected feature matches.",
+    "The T6.2 OpenCV comparison uses INTER_LINEAR, whose interpolation-weight quantization can cause small differences from exact NumPy bilinear interpolation.",
+    "T6.4 saved camera snapshots were downscaled to 640x360 for morphology/CCL evaluation; T6.2 reports its own full-resolution warp comparisons."
+  ]
+}
