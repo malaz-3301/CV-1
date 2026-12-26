@@ -1,0 +1,507 @@
+{
+  "recognition": [
+    {
+      "n": 8,
+      "board_px": 500,
+      "angle": 0,
+      "tilt": 0,
+      "detected": 8,
+      "accuracy": 1.0,
+      "found": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "orientation_ms": 290.74
+    },
+    {
+      "n": 8,
+      "board_px": 500,
+      "angle": 90,
+      "tilt": 0,
+      "detected": 8,
+      "accuracy": 0.9844,
+      "found": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "orientation_ms": 282.06
+    },
+    {
+      "n": 8,
+      "board_px": 500,
+      "angle": 12,
+      "tilt": 35,
+      "detected": 8,
+      "accuracy": 1.0,
+      "found": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "orientation_ms": 308.71
+    },
+    {
+      "n": 8,
+      "board_px": 320,
+      "angle": 0,
+      "tilt": 0,
+      "detected": 8,
+      "accuracy": 1.0,
+      "found": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "orientation_ms": 283.26
+    },
+    {
+      "n": 10,
+      "board_px": 500,
+      "angle": 0,
+      "tilt": 0,
+      "detected": 10,
+      "accuracy": 1.0,
+      "found": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "orientation_ms": 479.92
+    },
+    {
+      "n": 10,
+      "board_px": 500,
+      "angle": 90,
+      "tilt": 0,
+      "detected": 10,
+      "accuracy": 0.99,
+      "found": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف"
+      ],
+      "false_positive": [],
+      "orientation_ms": 424.84
+    },
+    {
+      "n": 10,
+      "board_px": 500,
+      "angle": 12,
+      "tilt": 35,
+      "detected": 10,
+      "accuracy": 0.99,
+      "found": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "orientation_ms": 388.48
+    },
+    {
+      "n": 10,
+      "board_px": 320,
+      "angle": 0,
+      "tilt": 0,
+      "detected": 10,
+      "accuracy": 0.97,
+      "found": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "orientation_ms": 445.45
+    },
+    {
+      "n": 12,
+      "board_px": 500,
+      "angle": 0,
+      "tilt": 0,
+      "detected": 12,
+      "accuracy": 0.9792,
+      "found": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "orientation_ms": 601.59
+    },
+    {
+      "n": 12,
+      "board_px": 500,
+      "angle": 90,
+      "tilt": 0,
+      "detected": 12,
+      "accuracy": 0.9931,
+      "found": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "orientation_ms": 624.7
+    },
+    {
+      "n": 12,
+      "board_px": 500,
+      "angle": 12,
+      "tilt": 35,
+      "detected": 12,
+      "accuracy": 0.9514,
+      "found": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "orientation_ms": 654.93
+    },
+    {
+      "n": 12,
+      "board_px": 320,
+      "angle": 0,
+      "tilt": 0,
+      "detected": 12,
+      "accuracy": 0.8681,
+      "found": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "بحر",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "orientation_ms": 647.64
+    },
+    {
+      "n": 16,
+      "board_px": 500,
+      "angle": 0,
+      "tilt": 0,
+      "detected": 16,
+      "accuracy": 0.9609,
+      "found": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "orientation_ms": 1104.06
+    },
+    {
+      "n": 16,
+      "board_px": 500,
+      "angle": 90,
+      "tilt": 0,
+      "detected": 16,
+      "accuracy": 0.9648,
+      "found": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "orientation_ms": 1075.47
+    },
+    {
+      "n": 16,
+      "board_px": 500,
+      "angle": 12,
+      "tilt": 35,
+      "detected": 16,
+      "accuracy": 0.9609,
+      "found": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "orientation_ms": 1169.79
+    },
+    {
+      "n": 16,
+      "board_px": 320,
+      "angle": 0,
+      "tilt": 0,
+      "detected": 16,
+      "accuracy": 0.8242,
+      "found": [
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "orientation_ms": 1115.53
+    }
+  ],
+  "integrated": [
+    {
+      "scenario": "static",
+      "frames": 180,
+      "track_frames": 91,
+      "invalid_geometry_frames": 0,
+      "sessions": [
+        1
+      ],
+      "detected_sizes": [
+        16
+      ],
+      "max_rendered": 8,
+      "ever_rendered": [
+        "بحر",
+        "بيت",
+        "خريف",
+        "شمس",
+        "صديق",
+        "قلم",
+        "كتاب",
+        "نجم"
+      ],
+      "last_rendered": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "median_processing_fps": 48.22,
+      "minimum_processing_fps": 8.78,
+      "max_occlusion": 0.0
+    },
+    {
+      "scenario": "shift_rotate_tilt",
+      "frames": 45,
+      "track_frames": 45,
+      "invalid_geometry_frames": 0,
+      "sessions": [
+        1
+      ],
+      "detected_sizes": [
+        16
+      ],
+      "max_rendered": 8,
+      "ever_rendered": [
+        "بحر",
+        "بيت",
+        "خريف",
+        "شمس",
+        "صديق",
+        "قلم",
+        "كتاب",
+        "نجم"
+      ],
+      "last_rendered": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "median_processing_fps": 31.62,
+      "minimum_processing_fps": 10.2,
+      "max_occlusion": 0.0
+    },
+    {
+      "scenario": "occlusion",
+      "frames": 30,
+      "track_frames": 0,
+      "invalid_geometry_frames": 0,
+      "sessions": [
+        1
+      ],
+      "detected_sizes": [
+        16
+      ],
+      "max_rendered": 8,
+      "ever_rendered": [
+        "بحر",
+        "بيت",
+        "خريف",
+        "شمس",
+        "صديق",
+        "قلم",
+        "كتاب",
+        "نجم"
+      ],
+      "last_rendered": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "median_processing_fps": 27.84,
+      "minimum_processing_fps": 15.32,
+      "max_occlusion": 0.124
+    },
+    {
+      "scenario": "restore",
+      "frames": 150,
+      "track_frames": 57,
+      "invalid_geometry_frames": 0,
+      "sessions": [
+        1
+      ],
+      "detected_sizes": [
+        16
+      ],
+      "max_rendered": 8,
+      "ever_rendered": [
+        "بحر",
+        "بيت",
+        "خريف",
+        "شمس",
+        "صديق",
+        "قلم",
+        "كتاب",
+        "نجم"
+      ],
+      "last_rendered": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "median_processing_fps": 28.15,
+      "minimum_processing_fps": 8.9,
+      "max_occlusion": 0.0
+    },
+    {
+      "scenario": "replacement",
+      "frames": 180,
+      "track_frames": 138,
+      "invalid_geometry_frames": 1,
+      "sessions": [
+        1,
+        2
+      ],
+      "detected_sizes": [
+        8
+      ],
+      "max_rendered": 8,
+      "ever_rendered": [
+        "بحر",
+        "بيت",
+        "خريف",
+        "شمس",
+        "صديق",
+        "قلم",
+        "كتاب",
+        "نجم"
+      ],
+      "last_rendered": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "شمس",
+        "بحر",
+        "نجم",
+        "خريف",
+        "صديق"
+      ],
+      "false_positive": [],
+      "median_processing_fps": 44.11,
+      "minimum_processing_fps": 7.22,
+      "max_occlusion": 0.0
+    }
+  ]
+}

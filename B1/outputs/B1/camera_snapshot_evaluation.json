@@ -1,0 +1,135 @@
+{
+  "note": "Upright original frames only; no AR overlay, no ground truth used by the detector/reader. Minimum size is projected cell size, not resized 48px crop. No claim of universal threshold.",
+  "results": [
+    {
+      "file": "outputs/B1/snapshot_20261225_042527_683430.jpg",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 18.031652450561523,
+      "accuracy": 0.9140625,
+      "dot_count_rate": 0.4444444444444444,
+      "dot_signature_rate": 0.42063492063492064
+    },
+    {
+      "file": "outputs/B1/snapshot_20261225_042527_894187.jpg",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 18.03083038330078,
+      "accuracy": 0.9140625,
+      "dot_count_rate": 0.3968253968253968,
+      "dot_signature_rate": 0.373015873015873
+    },
+    {
+      "file": "outputs/B1/snapshot_20261225_042840_955560.jpg",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 23.727914810180664,
+      "accuracy": 0.93359375,
+      "dot_count_rate": 0.5317460317460317,
+      "dot_signature_rate": 0.5079365079365079
+    },
+    {
+      "file": "outputs/B1/snapshot_20261225_042842_892787.jpg",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 23.676998138427734,
+      "accuracy": 0.9296875,
+      "dot_count_rate": 0.5714285714285714,
+      "dot_signature_rate": 0.5476190476190477
+    },
+    {
+      "file": "outputs/B1/snapshot_20261225_042851_813491.jpg",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 20.901723861694336,
+      "accuracy": 0.8984375,
+      "dot_count_rate": 0.42063492063492064,
+      "dot_signature_rate": 0.3888888888888889
+    },
+    {
+      "file": "outputs/B1/snapshot_20261225_042852_177988.jpg",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 21.029640197753906,
+      "accuracy": 0.921875,
+      "dot_count_rate": 0.49206349206349204,
+      "dot_signature_rate": 0.46825396825396826
+    },
+    {
+      "file": "outputs/B1/snapshot_20261225_042852_471576.jpg",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 21.217309951782227,
+      "accuracy": 0.9296875,
+      "dot_count_rate": 0.48412698412698413,
+      "dot_signature_rate": 0.46825396825396826
+    },
+    {
+      "file": "outputs/B1/snapshot_20261225_044017_641530.jpg",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 20.994548797607422,
+      "accuracy": 0.92578125,
+      "dot_count_rate": 0.4523809523809524,
+      "dot_signature_rate": 0.4126984126984127
+    },
+    {
+      "file": "outputs/B1/snapshot_20261225_044024_111587.jpg",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 19.507062911987305,
+      "accuracy": 0.859375,
+      "dot_count_rate": 0.40476190476190477,
+      "dot_signature_rate": 0.38095238095238093
+    },
+    {
+      "file": "outputs/B1/snapshot_20261225_044028_954980.jpg",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 16.945810317993164,
+      "accuracy": 0.8359375,
+      "dot_count_rate": 0.2619047619047619,
+      "dot_signature_rate": 0.21428571428571427
+    },
+    {
+      "file": "outputs/B1/snapshot_20261225_044034_429756.jpg",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 15.033697128295898,
+      "accuracy": 0.69140625,
+      "dot_count_rate": 0.23015873015873015,
+      "dot_signature_rate": 0.16666666666666666
+    },
+    {
+      "file": "outputs/B1/snapshot_20261225_044039_530456.jpg",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": null,
+      "min_cell_px": null,
+      "accuracy": null,
+      "dot_count_rate": null,
+      "dot_signature_rate": null
+    },
+    {
+      "file": "outputs/B1/snapshot_20261225_044050_646535.jpg",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": null,
+      "min_cell_px": null,
+      "accuracy": null,
+      "dot_count_rate": null,
+      "dot_signature_rate": null
+    }
+  ]
+}

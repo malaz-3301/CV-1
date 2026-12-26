@@ -1,0 +1,125 @@
+[
+  {
+    "scenario": "static",
+    "frames": 190,
+    "states": {
+      "LOCK": 5,
+      "READ": 90,
+      "TRACK": 95
+    },
+    "max_words": 8,
+    "last": [
+      "كتاب",
+      "قلم",
+      "بيت",
+      "شمس",
+      "بحر",
+      "نجم",
+      "خريف",
+      "صديق"
+    ],
+    "false_words": [],
+    "recovered": 0,
+    "sizes": [
+      16
+    ],
+    "median_processing_fps": 56.36,
+    "minimum_processing_fps": 8.03
+  },
+  {
+    "scenario": "jitter",
+    "frames": 60,
+    "states": {
+      "READ": 60
+    },
+    "max_words": 8,
+    "last": [
+      "كتاب",
+      "قلم",
+      "بيت",
+      "شمس",
+      "بحر",
+      "نجم",
+      "خريف",
+      "صديق"
+    ],
+    "false_words": [],
+    "recovered": 0,
+    "sizes": [
+      16
+    ],
+    "median_processing_fps": 36.88,
+    "minimum_processing_fps": 27.2
+  },
+  {
+    "scenario": "brief_loss",
+    "frames": 4,
+    "states": {
+      "LOST": 1,
+      "SEARCH": 3
+    },
+    "max_words": 0,
+    "last": [],
+    "false_words": [],
+    "recovered": 0,
+    "sizes": [],
+    "median_processing_fps": 92.12,
+    "minimum_processing_fps": 61.51
+  },
+  {
+    "scenario": "return",
+    "frames": 160,
+    "states": {
+      "SEARCH": 1,
+      "LOCK": 5,
+      "READ": 95,
+      "TRACK": 59
+    },
+    "max_words": 8,
+    "last": [
+      "كتاب",
+      "قلم",
+      "بيت",
+      "شمس",
+      "بحر",
+      "نجم",
+      "خريف",
+      "صديق"
+    ],
+    "false_words": [],
+    "recovered": 1,
+    "sizes": [
+      16
+    ],
+    "median_processing_fps": 32.19,
+    "minimum_processing_fps": 8.49
+  },
+  {
+    "scenario": "replace",
+    "frames": 180,
+    "states": {
+      "LOST": 1,
+      "LOCK": 5,
+      "READ": 51,
+      "TRACK": 123
+    },
+    "max_words": 8,
+    "last": [
+      "كتاب",
+      "قلم",
+      "بيت",
+      "شمس",
+      "بحر",
+      "نجم",
+      "خريف",
+      "صديق"
+    ],
+    "false_words": [],
+    "recovered": 0,
+    "sizes": [
+      8
+    ],
+    "median_processing_fps": 45.17,
+    "minimum_processing_fps": 7.84
+  }
+]

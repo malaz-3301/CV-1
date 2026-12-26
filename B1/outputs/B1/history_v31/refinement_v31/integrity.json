@@ -1,0 +1,20 @@
+{
+  "baseline": "B1_V3_Verified.zip",
+  "modified_existing_B1_files": [
+    "B1/AI_LOG.md",
+    "B1/FINAL_HANDOVER_AR.md",
+    "B1/README.md",
+    "B1/ar_wordsearch/__main__.py",
+    "B1/experiments/B1/evaluate_required.py",
+    "B1/experiments/B1/generate_assets.py",
+    "B1/src/B1/grid.py",
+    "B1/src/B1/recognition.py",
+    "B1/src/T4/runtime.py",
+    "B1/src/T4/stability.py",
+    "B1/src/T4/tracking.py"
+  ],
+  "missing_existing_B1_files": [],
+  "checked_core_src_data_files": 116,
+  "changed_core_files": [],
+  "note": "Only B1 is distributed; core files not written or included."
+}

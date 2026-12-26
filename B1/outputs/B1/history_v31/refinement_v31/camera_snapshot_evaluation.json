@@ -1,0 +1,135 @@
+{
+  "note": "Upright original frames only; no AR overlay, no ground truth used by the detector/reader. Minimum size is projected cell size, not resized 48px crop. No claim of universal threshold.",
+  "results": [
+    {
+      "file": "outputs/B1/refinement_v31/snapshots/snapshot_20261225_042527_683430.webp",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 18.03734588623047,
+      "accuracy": 0.95703125,
+      "dot_count_rate": 0.42857142857142855,
+      "dot_signature_rate": 0.42857142857142855
+    },
+    {
+      "file": "outputs/B1/refinement_v31/snapshots/snapshot_20261225_042527_894187.webp",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 18.024656295776367,
+      "accuracy": 0.94921875,
+      "dot_count_rate": 0.3968253968253968,
+      "dot_signature_rate": 0.3968253968253968
+    },
+    {
+      "file": "outputs/B1/refinement_v31/snapshots/snapshot_20261225_042840_955560.webp",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 23.729612350463867,
+      "accuracy": 0.984375,
+      "dot_count_rate": 0.5396825396825397,
+      "dot_signature_rate": 0.5396825396825397
+    },
+    {
+      "file": "outputs/B1/refinement_v31/snapshots/snapshot_20261225_042842_892787.webp",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 23.675304412841797,
+      "accuracy": 0.98046875,
+      "dot_count_rate": 0.5396825396825397,
+      "dot_signature_rate": 0.5396825396825397
+    },
+    {
+      "file": "outputs/B1/refinement_v31/snapshots/snapshot_20261225_042851_813491.webp",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 20.898658752441406,
+      "accuracy": 0.97265625,
+      "dot_count_rate": 0.38095238095238093,
+      "dot_signature_rate": 0.38095238095238093
+    },
+    {
+      "file": "outputs/B1/refinement_v31/snapshots/snapshot_20261225_042852_177988.webp",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 21.033538818359375,
+      "accuracy": 0.97265625,
+      "dot_count_rate": 0.47619047619047616,
+      "dot_signature_rate": 0.47619047619047616
+    },
+    {
+      "file": "outputs/B1/refinement_v31/snapshots/snapshot_20261225_042852_471576.webp",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 21.213214874267578,
+      "accuracy": 0.97265625,
+      "dot_count_rate": 0.5238095238095238,
+      "dot_signature_rate": 0.5238095238095238
+    },
+    {
+      "file": "outputs/B1/refinement_v31/snapshots/snapshot_20261225_044017_641530.webp",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 20.996036529541016,
+      "accuracy": 0.9609375,
+      "dot_count_rate": 0.4365079365079365,
+      "dot_signature_rate": 0.4365079365079365
+    },
+    {
+      "file": "outputs/B1/refinement_v31/snapshots/snapshot_20261225_044024_111587.webp",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 19.51185417175293,
+      "accuracy": 0.9609375,
+      "dot_count_rate": 0.4523809523809524,
+      "dot_signature_rate": 0.4365079365079365
+    },
+    {
+      "file": "outputs/B1/refinement_v31/snapshots/snapshot_20261225_044028_954980.webp",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 16.948476791381836,
+      "accuracy": 0.83984375,
+      "dot_count_rate": 0.20634920634920634,
+      "dot_signature_rate": 0.20634920634920634
+    },
+    {
+      "file": "outputs/B1/refinement_v31/snapshots/snapshot_20261225_044034_429756.webp",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": 16,
+      "min_cell_px": 15.03968334197998,
+      "accuracy": 0.76953125,
+      "dot_count_rate": 0.18253968253968253,
+      "dot_signature_rate": 0.18253968253968253
+    },
+    {
+      "file": "outputs/B1/refinement_v31/snapshots/snapshot_20261225_044039_530456.webp",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": null,
+      "min_cell_px": null,
+      "accuracy": null,
+      "dot_count_rate": null,
+      "dot_signature_rate": null
+    },
+    {
+      "file": "outputs/B1/refinement_v31/snapshots/snapshot_20261225_044050_646535.webp",
+      "frame_width": 1280,
+      "frame_height": 720,
+      "detected": null,
+      "min_cell_px": null,
+      "accuracy": null,
+      "dot_count_rate": null,
+      "dot_signature_rate": null
+    }
+  ]
+}

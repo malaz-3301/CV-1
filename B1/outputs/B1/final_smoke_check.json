@@ -1,0 +1,52 @@
+{
+  "arabic_letters": 28,
+  "dot_metadata_covers_all_letters": true,
+  "exact_search_directions_passed": [
+    [
+      -1,
+      -1
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "utf8_words": [
+    "كتاب",
+    "قلم",
+    "بيت",
+    "شمس",
+    "بحر",
+    "نجم",
+    "خريف",
+    "صديق",
+    "مستحيل"
+  ],
+  "absent_word_check_passed_all_directions": true,
+  "core_selected_pytest_passed": 37,
+  "core_selected_pytest_subtests_passed": 3
+}

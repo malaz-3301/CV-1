@@ -1,0 +1,418 @@
+{
+  "V3": [
+    {
+      "case": "snapshot_20261225_042527_683430.webp",
+      "accuracy": 0.90234375,
+      "unknown": 0,
+      "signature": 0.4126984126984127,
+      "dot_count": 0.4365079365079365,
+      "recognition_ms": 283.4999879996758,
+      "correct_paths": 7,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_042527_894187.webp",
+      "accuracy": 0.90234375,
+      "unknown": 0,
+      "signature": 0.373015873015873,
+      "dot_count": 0.3968253968253968,
+      "recognition_ms": 306.44742299955396,
+      "correct_paths": 7,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_042840_955560.webp",
+      "accuracy": 0.93359375,
+      "unknown": 0,
+      "signature": 0.5158730158730159,
+      "dot_count": 0.5317460317460317,
+      "recognition_ms": 377.98939400090603,
+      "correct_paths": 8,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_042842_892787.webp",
+      "accuracy": 0.9296875,
+      "unknown": 0,
+      "signature": 0.5238095238095238,
+      "dot_count": 0.5476190476190477,
+      "recognition_ms": 386.79598000089754,
+      "correct_paths": 8,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_042851_813491.webp",
+      "accuracy": 0.91015625,
+      "unknown": 0,
+      "signature": 0.373015873015873,
+      "dot_count": 0.3968253968253968,
+      "recognition_ms": 406.2825810015056,
+      "correct_paths": 8,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_042852_177988.webp",
+      "accuracy": 0.92578125,
+      "unknown": 1,
+      "signature": 0.4603174603174603,
+      "dot_count": 0.48412698412698413,
+      "recognition_ms": 292.11129900068045,
+      "correct_paths": 8,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_042852_471576.webp",
+      "accuracy": 0.91796875,
+      "unknown": 0,
+      "signature": 0.48412698412698413,
+      "dot_count": 0.5079365079365079,
+      "recognition_ms": 303.4111090000806,
+      "correct_paths": 7,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_044017_641530.webp",
+      "accuracy": 0.90234375,
+      "unknown": 0,
+      "signature": 0.40476190476190477,
+      "dot_count": 0.4365079365079365,
+      "recognition_ms": 310.0610689998575,
+      "correct_paths": 7,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_044024_111587.webp",
+      "accuracy": 0.87890625,
+      "unknown": 0,
+      "signature": 0.3888888888888889,
+      "dot_count": 0.4126984126984127,
+      "recognition_ms": 290.5435509983363,
+      "correct_paths": 7,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_044028_954980.webp",
+      "accuracy": 0.78125,
+      "unknown": 1,
+      "signature": 0.1984126984126984,
+      "dot_count": 0.23809523809523808,
+      "recognition_ms": 263.08216200050083,
+      "correct_paths": 3,
+      "false_paths": 1
+    },
+    {
+      "case": "snapshot_20261225_044034_429756.webp",
+      "accuracy": 0.7265625,
+      "unknown": 0,
+      "signature": 0.19047619047619047,
+      "dot_count": 0.2619047619047619,
+      "recognition_ms": 269.81721999982256,
+      "correct_paths": 3,
+      "false_paths": 0
+    },
+    {
+      "case": "16_clean",
+      "accuracy": 0.9583333333333334,
+      "unknown": 0,
+      "signature": 0.5777777777777777,
+      "dot_count": 0.5888888888888889,
+      "recognition_ms": 203.2054800001788
+    },
+    {
+      "case": "16_gaussian",
+      "accuracy": 0.6904761904761905,
+      "unknown": 0,
+      "signature": 0.1,
+      "dot_count": 0.1,
+      "recognition_ms": 191.17631900007837
+    },
+    {
+      "case": "16_motion",
+      "accuracy": 0.6369047619047619,
+      "unknown": 0,
+      "signature": 0.37777777777777777,
+      "dot_count": 0.37777777777777777,
+      "recognition_ms": 193.05576999977347
+    },
+    {
+      "case": "24_clean",
+      "accuracy": 0.9940476190476191,
+      "unknown": 0,
+      "signature": 0.8,
+      "dot_count": 0.8333333333333334,
+      "recognition_ms": 205.33331700062263
+    },
+    {
+      "case": "24_gaussian",
+      "accuracy": 0.9464285714285714,
+      "unknown": 0,
+      "signature": 0.5333333333333333,
+      "dot_count": 0.5333333333333333,
+      "recognition_ms": 184.3776469995646
+    },
+    {
+      "case": "24_motion",
+      "accuracy": 0.9642857142857143,
+      "unknown": 0,
+      "signature": 0.6111111111111112,
+      "dot_count": 0.6222222222222222,
+      "recognition_ms": 222.4507539995102
+    },
+    {
+      "case": "48_clean",
+      "accuracy": 1.0,
+      "unknown": 0,
+      "signature": 0.9111111111111111,
+      "dot_count": 0.9444444444444444,
+      "recognition_ms": 268.61273999929836
+    },
+    {
+      "case": "48_gaussian",
+      "accuracy": 1.0,
+      "unknown": 0,
+      "signature": 0.8888888888888888,
+      "dot_count": 0.9222222222222223,
+      "recognition_ms": 185.01026200101478
+    },
+    {
+      "case": "48_motion",
+      "accuracy": 1.0,
+      "unknown": 0,
+      "signature": 0.6333333333333333,
+      "dot_count": 0.6666666666666666,
+      "recognition_ms": 191.96059299974877
+    },
+    {
+      "case": "96_clean",
+      "accuracy": 1.0,
+      "unknown": 0,
+      "signature": 0.9111111111111111,
+      "dot_count": 0.9444444444444444,
+      "recognition_ms": 203.09037100014393
+    },
+    {
+      "case": "96_gaussian",
+      "accuracy": 1.0,
+      "unknown": 0,
+      "signature": 0.9111111111111111,
+      "dot_count": 0.9444444444444444,
+      "recognition_ms": 175.83056500006933
+    },
+    {
+      "case": "96_motion",
+      "accuracy": 1.0,
+      "unknown": 0,
+      "signature": 0.9222222222222223,
+      "dot_count": 0.9555555555555556,
+      "recognition_ms": 201.55879900084983
+    }
+  ],
+  "candidate": [
+    {
+      "case": "snapshot_20261225_042527_683430.webp",
+      "accuracy": 0.95703125,
+      "unknown": 0,
+      "signature": 0.42857142857142855,
+      "dot_count": 0.42857142857142855,
+      "recognition_ms": 525.5873629994312,
+      "correct_paths": 7,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_042527_894187.webp",
+      "accuracy": 0.94921875,
+      "unknown": 0,
+      "signature": 0.3968253968253968,
+      "dot_count": 0.3968253968253968,
+      "recognition_ms": 369.5046220000222,
+      "correct_paths": 7,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_042840_955560.webp",
+      "accuracy": 0.984375,
+      "unknown": 0,
+      "signature": 0.5396825396825397,
+      "dot_count": 0.5396825396825397,
+      "recognition_ms": 364.8408509998262,
+      "correct_paths": 8,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_042842_892787.webp",
+      "accuracy": 0.98046875,
+      "unknown": 0,
+      "signature": 0.5396825396825397,
+      "dot_count": 0.5396825396825397,
+      "recognition_ms": 354.51496499990753,
+      "correct_paths": 8,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_042851_813491.webp",
+      "accuracy": 0.97265625,
+      "unknown": 0,
+      "signature": 0.38095238095238093,
+      "dot_count": 0.38095238095238093,
+      "recognition_ms": 398.13854599924525,
+      "correct_paths": 8,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_042852_177988.webp",
+      "accuracy": 0.97265625,
+      "unknown": 0,
+      "signature": 0.47619047619047616,
+      "dot_count": 0.47619047619047616,
+      "recognition_ms": 285.9133540005132,
+      "correct_paths": 8,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_042852_471576.webp",
+      "accuracy": 0.97265625,
+      "unknown": 0,
+      "signature": 0.5238095238095238,
+      "dot_count": 0.5238095238095238,
+      "recognition_ms": 296.309317000123,
+      "correct_paths": 7,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_044017_641530.webp",
+      "accuracy": 0.9609375,
+      "unknown": 0,
+      "signature": 0.4365079365079365,
+      "dot_count": 0.4365079365079365,
+      "recognition_ms": 303.04638699999487,
+      "correct_paths": 7,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_044024_111587.webp",
+      "accuracy": 0.9609375,
+      "unknown": 0,
+      "signature": 0.4365079365079365,
+      "dot_count": 0.4523809523809524,
+      "recognition_ms": 298.255985000651,
+      "correct_paths": 7,
+      "false_paths": 0
+    },
+    {
+      "case": "snapshot_20261225_044028_954980.webp",
+      "accuracy": 0.83984375,
+      "unknown": 0,
+      "signature": 0.20634920634920634,
+      "dot_count": 0.20634920634920634,
+      "recognition_ms": 298.4030570005416,
+      "correct_paths": 3,
+      "false_paths": 1
+    },
+    {
+      "case": "snapshot_20261225_044034_429756.webp",
+      "accuracy": 0.76953125,
+      "unknown": 0,
+      "signature": 0.18253968253968253,
+      "dot_count": 0.18253968253968253,
+      "recognition_ms": 277.82947099876765,
+      "correct_paths": 3,
+      "false_paths": 0
+    },
+    {
+      "case": "16_clean",
+      "accuracy": 0.9583333333333334,
+      "unknown": 0,
+      "signature": 0.6111111111111112,
+      "dot_count": 0.6222222222222222,
+      "recognition_ms": 187.2283660013636
+    },
+    {
+      "case": "16_gaussian",
+      "accuracy": 0.6904761904761905,
+      "unknown": 0,
+      "signature": 0.1,
+      "dot_count": 0.1,
+      "recognition_ms": 181.6945320006198
+    },
+    {
+      "case": "16_motion",
+      "accuracy": 0.6369047619047619,
+      "unknown": 0,
+      "signature": 0.35555555555555557,
+      "dot_count": 0.35555555555555557,
+      "recognition_ms": 196.48608100033016
+    },
+    {
+      "case": "24_clean",
+      "accuracy": 0.9940476190476191,
+      "unknown": 0,
+      "signature": 0.8555555555555555,
+      "dot_count": 0.8888888888888888,
+      "recognition_ms": 240.13067899977614
+    },
+    {
+      "case": "24_gaussian",
+      "accuracy": 0.9464285714285714,
+      "unknown": 0,
+      "signature": 0.5333333333333333,
+      "dot_count": 0.5333333333333333,
+      "recognition_ms": 236.01179599972966
+    },
+    {
+      "case": "24_motion",
+      "accuracy": 0.9642857142857143,
+      "unknown": 0,
+      "signature": 0.6111111111111112,
+      "dot_count": 0.6222222222222222,
+      "recognition_ms": 210.76937199904933
+    },
+    {
+      "case": "48_clean",
+      "accuracy": 1.0,
+      "unknown": 0,
+      "signature": 0.9333333333333333,
+      "dot_count": 0.9666666666666667,
+      "recognition_ms": 252.35091099966667
+    },
+    {
+      "case": "48_gaussian",
+      "accuracy": 1.0,
+      "unknown": 0,
+      "signature": 0.9444444444444444,
+      "dot_count": 0.9777777777777777,
+      "recognition_ms": 247.73882800036517
+    },
+    {
+      "case": "48_motion",
+      "accuracy": 1.0,
+      "unknown": 0,
+      "signature": 0.8111111111111111,
+      "dot_count": 0.8444444444444444,
+      "recognition_ms": 248.8404609994177
+    },
+    {
+      "case": "96_clean",
+      "accuracy": 1.0,
+      "unknown": 0,
+      "signature": 0.9333333333333333,
+      "dot_count": 0.9666666666666667,
+      "recognition_ms": 246.0333349990833
+    },
+    {
+      "case": "96_gaussian",
+      "accuracy": 1.0,
+      "unknown": 0,
+      "signature": 0.9333333333333333,
+      "dot_count": 0.9666666666666667,
+      "recognition_ms": 233.50959900017187
+    },
+    {
+      "case": "96_motion",
+      "accuracy": 1.0,
+      "unknown": 0,
+      "signature": 0.9444444444444444,
+      "dot_count": 0.9777777777777777,
+      "recognition_ms": 223.97555699899385
+    }
+  ]
+}

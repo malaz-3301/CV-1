@@ -1,0 +1,517 @@
+{
+  "method": "Controlled synthetic isolated cells; two font variants per script in supplied run, three translations; same pixel sizes and blur conditions. Count and above/below signature compared with nominal Arabic dots; adjacent dots may merge even at high resolution. No camera inference. 95% signature rate is an experiment threshold, not a project grading rule.",
+  "fonts": {
+    "ar": [
+      "DejaVuSans.ttf",
+      "NotoSansArabic-Regular.ttf"
+    ],
+    "en": [
+      "DejaVuSans.ttf",
+      "LiberationSans-Regular.ttf"
+    ]
+  },
+  "comparison_at_48px_clean": {
+    "ar": {
+      "accuracy": 1.0,
+      "samples": 168,
+      "file": "confusion_ar_48_clean.csv"
+    },
+    "en": {
+      "accuracy": 0.9807692307692307,
+      "samples": 156,
+      "file": "confusion_en_48_clean.csv"
+    }
+  },
+  "minimum_tested_cell_px_at_95pct_correct_dot_signature": {
+    "clean": 40,
+    "gaussian": 64,
+    "motion": 64
+  },
+  "minimum_tested_cell_px_at_95pct_correct_dot_count": {
+    "clean": 32,
+    "gaussian": 48,
+    "motion": 64
+  },
+  "summary": [
+    {
+      "language": "ar",
+      "cell_px": 16,
+      "condition": "clean",
+      "n": 168,
+      "accuracy": 0.9583333333333334,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.6111111111111112,
+      "dot_count_rate": 0.6222222222222222
+    },
+    {
+      "language": "ar",
+      "cell_px": 16,
+      "condition": "gaussian",
+      "n": 168,
+      "accuracy": 0.6904761904761905,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.1,
+      "dot_count_rate": 0.1
+    },
+    {
+      "language": "ar",
+      "cell_px": 16,
+      "condition": "motion",
+      "n": 168,
+      "accuracy": 0.6369047619047619,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.35555555555555557,
+      "dot_count_rate": 0.35555555555555557
+    },
+    {
+      "language": "ar",
+      "cell_px": 20,
+      "condition": "clean",
+      "n": 168,
+      "accuracy": 1.0,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.7888888888888889,
+      "dot_count_rate": 0.8222222222222222
+    },
+    {
+      "language": "ar",
+      "cell_px": 20,
+      "condition": "gaussian",
+      "n": 168,
+      "accuracy": 0.8809523809523809,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.34444444444444444,
+      "dot_count_rate": 0.34444444444444444
+    },
+    {
+      "language": "ar",
+      "cell_px": 20,
+      "condition": "motion",
+      "n": 168,
+      "accuracy": 0.9285714285714286,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.5,
+      "dot_count_rate": 0.5
+    },
+    {
+      "language": "ar",
+      "cell_px": 24,
+      "condition": "clean",
+      "n": 168,
+      "accuracy": 0.9940476190476191,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.8555555555555555,
+      "dot_count_rate": 0.8888888888888888
+    },
+    {
+      "language": "ar",
+      "cell_px": 24,
+      "condition": "gaussian",
+      "n": 168,
+      "accuracy": 0.9464285714285714,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.5333333333333333,
+      "dot_count_rate": 0.5333333333333333
+    },
+    {
+      "language": "ar",
+      "cell_px": 24,
+      "condition": "motion",
+      "n": 168,
+      "accuracy": 0.9642857142857143,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.6111111111111112,
+      "dot_count_rate": 0.6222222222222222
+    },
+    {
+      "language": "ar",
+      "cell_px": 32,
+      "condition": "clean",
+      "n": 168,
+      "accuracy": 1.0,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.9444444444444444,
+      "dot_count_rate": 0.9777777777777777
+    },
+    {
+      "language": "ar",
+      "cell_px": 32,
+      "condition": "gaussian",
+      "n": 168,
+      "accuracy": 1.0,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.7,
+      "dot_count_rate": 0.7333333333333333
+    },
+    {
+      "language": "ar",
+      "cell_px": 32,
+      "condition": "motion",
+      "n": 168,
+      "accuracy": 0.9880952380952381,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.6444444444444445,
+      "dot_count_rate": 0.6777777777777778
+    },
+    {
+      "language": "ar",
+      "cell_px": 40,
+      "condition": "clean",
+      "n": 168,
+      "accuracy": 1.0,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.9666666666666667,
+      "dot_count_rate": 1.0
+    },
+    {
+      "language": "ar",
+      "cell_px": 40,
+      "condition": "gaussian",
+      "n": 168,
+      "accuracy": 1.0,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.8222222222222222,
+      "dot_count_rate": 0.8555555555555555
+    },
+    {
+      "language": "ar",
+      "cell_px": 40,
+      "condition": "motion",
+      "n": 168,
+      "accuracy": 0.9940476190476191,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.7666666666666667,
+      "dot_count_rate": 0.8
+    },
+    {
+      "language": "ar",
+      "cell_px": 48,
+      "condition": "clean",
+      "n": 168,
+      "accuracy": 1.0,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.9333333333333333,
+      "dot_count_rate": 0.9666666666666667
+    },
+    {
+      "language": "ar",
+      "cell_px": 48,
+      "condition": "gaussian",
+      "n": 168,
+      "accuracy": 1.0,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.9444444444444444,
+      "dot_count_rate": 0.9777777777777777
+    },
+    {
+      "language": "ar",
+      "cell_px": 48,
+      "condition": "motion",
+      "n": 168,
+      "accuracy": 1.0,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.8111111111111111,
+      "dot_count_rate": 0.8444444444444444
+    },
+    {
+      "language": "ar",
+      "cell_px": 64,
+      "condition": "clean",
+      "n": 168,
+      "accuracy": 1.0,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.9444444444444444,
+      "dot_count_rate": 0.9777777777777777
+    },
+    {
+      "language": "ar",
+      "cell_px": 64,
+      "condition": "gaussian",
+      "n": 168,
+      "accuracy": 1.0,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.9666666666666667,
+      "dot_count_rate": 1.0
+    },
+    {
+      "language": "ar",
+      "cell_px": 64,
+      "condition": "motion",
+      "n": 168,
+      "accuracy": 1.0,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.9555555555555556,
+      "dot_count_rate": 0.9888888888888889
+    },
+    {
+      "language": "ar",
+      "cell_px": 96,
+      "condition": "clean",
+      "n": 168,
+      "accuracy": 1.0,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.9333333333333333,
+      "dot_count_rate": 0.9666666666666667
+    },
+    {
+      "language": "ar",
+      "cell_px": 96,
+      "condition": "gaussian",
+      "n": 168,
+      "accuracy": 1.0,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.9333333333333333,
+      "dot_count_rate": 0.9666666666666667
+    },
+    {
+      "language": "ar",
+      "cell_px": 96,
+      "condition": "motion",
+      "n": 168,
+      "accuracy": 1.0,
+      "dotted_n": 90,
+      "dot_signature_rate": 0.9444444444444444,
+      "dot_count_rate": 0.9777777777777777
+    },
+    {
+      "language": "en",
+      "cell_px": 16,
+      "condition": "clean",
+      "n": 156,
+      "accuracy": 0.9743589743589743,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 16,
+      "condition": "gaussian",
+      "n": 156,
+      "accuracy": 0.9487179487179487,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 16,
+      "condition": "motion",
+      "n": 156,
+      "accuracy": 0.9743589743589743,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 20,
+      "condition": "clean",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 20,
+      "condition": "gaussian",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 20,
+      "condition": "motion",
+      "n": 156,
+      "accuracy": 1.0,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 24,
+      "condition": "clean",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 24,
+      "condition": "gaussian",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 24,
+      "condition": "motion",
+      "n": 156,
+      "accuracy": 0.9871794871794872,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 32,
+      "condition": "clean",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 32,
+      "condition": "gaussian",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 32,
+      "condition": "motion",
+      "n": 156,
+      "accuracy": 1.0,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 40,
+      "condition": "clean",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 40,
+      "condition": "gaussian",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 40,
+      "condition": "motion",
+      "n": 156,
+      "accuracy": 1.0,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 48,
+      "condition": "clean",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 48,
+      "condition": "gaussian",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 48,
+      "condition": "motion",
+      "n": 156,
+      "accuracy": 0.9871794871794872,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 64,
+      "condition": "clean",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 64,
+      "condition": "gaussian",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 64,
+      "condition": "motion",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 96,
+      "condition": "clean",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 96,
+      "condition": "gaussian",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    },
+    {
+      "language": "en",
+      "cell_px": 96,
+      "condition": "motion",
+      "n": 156,
+      "accuracy": 0.9807692307692307,
+      "dotted_n": 0,
+      "dot_signature_rate": "",
+      "dot_count_rate": ""
+    }
+  ]
+}

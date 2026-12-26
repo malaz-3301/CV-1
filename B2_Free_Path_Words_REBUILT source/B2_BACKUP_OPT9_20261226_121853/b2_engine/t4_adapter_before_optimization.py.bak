@@ -1,0 +1,64 @@
+﻿"""Independent B2 adapter for stable T4 letter grids."""
+
+from .search import search_free_paths
+
+
+class B2T4Adapter:
+    def __init__(self, words):
+        self.words = tuple(words)
+        self.results = {}
+        self.session_id = None
+
+    def process(self, matrix, *, stable, session_id):
+        if not stable or matrix is None:
+            return None
+
+        if self.session_id != session_id:
+            self.results = {}
+            self.session_id = session_id
+
+        results = search_free_paths(matrix, self.words)
+        self.results = results
+        return results
+
+    def reset(self):
+        self.results = {}
+        self.session_id = None
+
+
+def to_t5_solution(matrix, paths_by_word, *, selected=None):
+    """Convert B2 turning paths to the T5 overlay solution format."""
+    import numpy as np
+
+    grid = np.asarray(matrix)
+    if grid.ndim != 2:
+        raise ValueError("Expected a 2D letter grid")
+
+    rows, cols = grid.shape
+    selected = {} if selected is None else selected
+    results = []
+
+    for word, paths in paths_by_word.items():
+        paths = list(paths)
+        chosen = [paths[selected.get(word, 0) % len(paths)]] if paths else []
+
+        results.append({
+            "word": word,
+            "found": bool(chosen),
+            "status": "exact" if chosen else "not_found",
+            "matches": [
+                {
+                    "cells": [tuple(cell) for cell in path],
+                    "start": tuple(path[0]),
+                    "end": tuple(path[-1]),
+                }
+                for path in chosen
+            ],
+        })
+
+    return {
+        "rows": rows,
+        "cols": cols,
+        "matrix": grid.copy(),
+        "results": results,
+    }

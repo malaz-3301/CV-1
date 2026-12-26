@@ -1,0 +1,4 @@
+# T4 direct dependencies
+# Python standard library is also used.
+numpy==2.5.1
+opencv-contrib-python==5.0.0.93

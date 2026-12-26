@@ -1,0 +1,108 @@
+[
+  {
+    "phase": "photo_static",
+    "frames": 240,
+    "states": {
+      "LOCK": 5,
+      "READ": 128,
+      "TRACK": 107
+    },
+    "first_track_frame": 134,
+    "median_processing_fps": 65.68960900004733,
+    "full_detection_rate": 0.0125,
+    "detected_sizes": [
+      16
+    ],
+    "max_known": 256,
+    "max_words": 8,
+    "words": [
+      "بحر",
+      "بيت",
+      "خريف",
+      "شمس",
+      "صديق",
+      "قلم",
+      "كتاب",
+      "نجم"
+    ],
+    "frames_with_unexpected_word": 0,
+    "final_searches": 1
+  },
+  {
+    "phase": "blank",
+    "frames": 36,
+    "states": {
+      "LOST": 1,
+      "SEARCH": 35
+    },
+    "first_track_frame": null,
+    "median_processing_fps": 1970.3774678212485,
+    "full_detection_rate": 0.25,
+    "detected_sizes": [],
+    "max_known": 0,
+    "max_words": 0,
+    "words": [],
+    "frames_with_unexpected_word": 0,
+    "final_searches": 0
+  },
+  {
+    "phase": "8x8",
+    "frames": 210,
+    "states": {
+      "SEARCH": 1,
+      "LOCK": 5,
+      "READ": 57,
+      "TRACK": 147
+    },
+    "first_track_frame": 64,
+    "median_processing_fps": 38.252924844626506,
+    "full_detection_rate": 0.014285714285714285,
+    "detected_sizes": [
+      8
+    ],
+    "max_known": 64,
+    "max_words": 8,
+    "words": [
+      "بحر",
+      "بيت",
+      "خريف",
+      "شمس",
+      "صديق",
+      "قلم",
+      "كتاب",
+      "نجم"
+    ],
+    "frames_with_unexpected_word": 0,
+    "final_searches": 1
+  },
+  {
+    "phase": "16x16",
+    "frames": 240,
+    "states": {
+      "LOST": 1,
+      "LOCK": 5,
+      "READ": 102,
+      "TRACK": 132
+    },
+    "first_track_frame": 109,
+    "median_processing_fps": 44.523652446477456,
+    "full_detection_rate": 0.0125,
+    "detected_sizes": [
+      16
+    ],
+    "max_known": 256,
+    "max_words": 8,
+    "words": [
+      "بحر",
+      "بيت",
+      "خريف",
+      "شمس",
+      "صديق",
+      "قلم",
+      "كتاب",
+      "نجم"
+    ],
+    "frames_with_unexpected_word": 0,
+    "final_searches": 1
+  }
+]

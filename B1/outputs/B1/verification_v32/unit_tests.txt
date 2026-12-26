@@ -1,0 +1,19 @@
+test_blank_not_a_letter (experiments.B1.test_refinement.RefinementTests.test_blank_not_a_letter) ... ok
+test_contradiction (experiments.B1.test_refinement.RefinementTests.test_contradiction) ... ok
+test_duplicate_not_a_vote (experiments.B1.test_refinement.RefinementTests.test_duplicate_not_a_vote) ... ok
+test_frame_rule (experiments.B1.test_refinement.RefinementTests.test_frame_rule) ... ok
+test_interleaved_missing_cells (experiments.B1.test_refinement.RefinementTests.test_interleaved_missing_cells) ... ok
+test_repeated_votes_and_unknown (experiments.B1.test_refinement.RefinementTests.test_repeated_votes_and_unknown) ... ok
+test_replacement_reset (experiments.B1.test_refinement.RefinementTests.test_replacement_reset) ... ok
+test_single_dot (experiments.B1.test_refinement.RefinementTests.test_single_dot) ... ok
+test_touching_dots (experiments.B1.test_refinement.RefinementTests.test_touching_dots) ... ok
+test_cooldown_does_not_submit (experiments.B1.test_performance_v32.PerformanceRegression.test_cooldown_does_not_submit) ... ok
+test_fast_split_preserves_classifier_features (experiments.B1.test_performance_v32.PerformanceRegression.test_fast_split_preserves_classifier_features) ... ok
+test_matrix_backends (experiments.B1.test_performance_v32.PerformanceRegression.test_matrix_backends) ... ok
+test_projection_empty (experiments.B1.test_performance_v32.PerformanceRegression.test_projection_empty) ... ok
+test_projection_equivalent_and_occlusion_transparent (experiments.B1.test_performance_v32.PerformanceRegression.test_projection_equivalent_and_occlusion_transparent) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.042s
+
+OK

@@ -1,0 +1,11 @@
+{
+  "readings": 400,
+  "correct_word_count_histogram": {
+    "0": 6,
+    "6": 50,
+    "7": 237,
+    "8": 107
+  },
+  "wrong_path_observations": 0,
+  "first_complete_preview_frame": 897
+}

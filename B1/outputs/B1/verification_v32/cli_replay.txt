@@ -1,0 +1,13 @@
+Q/ESC: exit | R: reset | D: debug | M: mirror | SPACE: pause | S: snapshot
+B1 version: V3.2
+Metrics: outputs/B1/verification_v32/cli_replay.csv
+Capture backend: FFMPEG
+OpenCV threads: 2
+Wall-clock throughput (including CSV and pauses): 69.52 FPS
+Median loop FPS: 93.92; frames: 100
+Minimum FPS: 6.84; frames below 15 FPS: 2/100
+Minimum rolling median (30 frames): 88.19
+Median FPS criterion: PASS
+Strict no-dip criterion: FAIL
+T4 full detection rate: 2.0%; AR overlay builds: 0
+AR quality redetections / resets: 0

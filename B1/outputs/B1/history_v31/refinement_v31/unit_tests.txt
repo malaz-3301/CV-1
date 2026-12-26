@@ -1,0 +1,14 @@
+test_blank_not_a_letter (__main__.RefinementTests.test_blank_not_a_letter) ... ok
+test_contradiction (__main__.RefinementTests.test_contradiction) ... ok
+test_duplicate_not_a_vote (__main__.RefinementTests.test_duplicate_not_a_vote) ... ok
+test_frame_rule (__main__.RefinementTests.test_frame_rule) ... ok
+test_interleaved_missing_cells (__main__.RefinementTests.test_interleaved_missing_cells) ... ok
+test_repeated_votes_and_unknown (__main__.RefinementTests.test_repeated_votes_and_unknown) ... ok
+test_replacement_reset (__main__.RefinementTests.test_replacement_reset) ... ok
+test_single_dot (__main__.RefinementTests.test_single_dot) ... ok
+test_touching_dots (__main__.RefinementTests.test_touching_dots) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.135s
+
+OK

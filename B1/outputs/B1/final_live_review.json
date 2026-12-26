@@ -1,0 +1,116 @@
+{
+  "live_grid16_v3.csv": {
+    "frames": 394,
+    "median_fps": 16.674,
+    "min_fps": 3.119,
+    "below_15": 79,
+    "states": {
+      "LOCK": 5,
+      "READ": 389
+    },
+    "full_detection_pct": 1.27,
+    "max_words": 8,
+    "grid_sizes": [
+      "16"
+    ],
+    "median_ms": {
+      "t4_ms": 27.957,
+      "processing_ms": 49.396,
+      "capture_ms": 3.338,
+      "display_ms": 7.027
+    }
+  },
+  "test_cell_size_v3.csv": {
+    "frames": 8922,
+    "median_fps": 26.413,
+    "min_fps": 2.985,
+    "below_15": 296,
+    "states": {
+      "SEARCH": 4739,
+      "LOCK": 594,
+      "READ": 3541,
+      "LOST": 48
+    },
+    "full_detection_pct": 27.52,
+    "max_words": 8,
+    "grid_sizes": [
+      "16"
+    ],
+    "median_ms": {
+      "t4_ms": 15.361,
+      "processing_ms": 16.654,
+      "capture_ms": 6.62,
+      "display_ms": 6.721
+    }
+  },
+  "test_cell_size_v3_02.csv": {
+    "frames": 45094,
+    "median_fps": 21.785,
+    "min_fps": 0.503,
+    "below_15": 9346,
+    "states": {
+      "SEARCH": 41356,
+      "LOCK": 371,
+      "READ": 3341,
+      "LOST": 26
+    },
+    "full_detection_pct": 45.99,
+    "max_words": 8,
+    "grid_sizes": [
+      "16"
+    ],
+    "median_ms": {
+      "t4_ms": 15.239,
+      "processing_ms": 16.202,
+      "capture_ms": 4.151,
+      "display_ms": 11.5
+    }
+  },
+  "test_replacement_v3.csv": {
+    "frames": 2387,
+    "median_fps": 7.699,
+    "min_fps": 0.604,
+    "below_15": 2267,
+    "states": {
+      "LOCK": 132,
+      "READ": 1989,
+      "LOST": 20,
+      "SEARCH": 246
+    },
+    "full_detection_pct": 6.95,
+    "max_words": 8,
+    "grid_sizes": [
+      "10",
+      "12",
+      "16",
+      "8"
+    ],
+    "median_ms": {
+      "t4_ms": 69.343,
+      "processing_ms": 74.968,
+      "capture_ms": 11.287,
+      "display_ms": 37.748
+    }
+  },
+  "test_stability_v3.csv": {
+    "frames": 625,
+    "median_fps": 6.838,
+    "min_fps": 0.653,
+    "below_15": 625,
+    "states": {
+      "LOCK": 20,
+      "READ": 605
+    },
+    "full_detection_pct": 1.28,
+    "max_words": 8,
+    "grid_sizes": [
+      "16"
+    ],
+    "median_ms": {
+      "t4_ms": 88.884,
+      "processing_ms": 94.235,
+      "capture_ms": 10.863,
+      "display_ms": 36.038
+    }
+  }
+}

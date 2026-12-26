@@ -1,0 +1,118 @@
+from pathlib import Path
+import cv2
+
+from b2_engine.live_runtime import create_b2_runtime
+from src.T5.integration import ARPipeline
+
+def load_words():
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--words", required=True)
+    args = parser.parse_args()
+
+    path = Path(args.words)
+    if not path.is_file():
+        parser.error(f"Words file not found: {path}")
+
+    words = [
+        line.strip().upper()
+        for line in path.read_text(encoding="utf-8-sig").splitlines()
+        if line.strip()
+    ]
+
+    if not words:
+        parser.error("Words file is empty")
+
+    return words
+
+
+WORDS = None
+
+CAMERA_SOURCE = 1
+
+def main():
+    global WORDS
+    WORDS = load_words()
+    print(f"Loaded {len(WORDS)} words")
+    runtime = create_b2_runtime(WORDS)
+    pipeline = ARPipeline(WORDS, runtime=runtime, backend="opencv")
+    camera = cv2.VideoCapture(CAMERA_SOURCE, cv2.CAP_DSHOW)
+
+    last_signature = None
+
+    try:
+        if not camera.isOpened():
+            raise RuntimeError("Cannot open Camo camera source 1")
+
+        print("B2 LIVE started")
+        print("Press Q to quit")
+
+        while True:
+            ok, frame = camera.read()
+            if not ok:
+                print("Camera frame unavailable")
+                break
+
+            result = pipeline.update(frame)
+
+            matrix = result.output.matrix
+            if matrix is not None and result.output.solution_valid:
+                from b2_engine.search import search_free_paths
+
+                paths_by_word = search_free_paths(matrix, WORDS)
+
+                signature = (
+                    result.output.session_id,
+                    tuple("".join(row) for row in matrix)
+                )
+
+                if signature != last_signature:
+                    last_signature = signature
+                    print("\n--- B2 LIVE PATH DIAGNOSTICS ---")
+
+                    for word, paths in paths_by_word.items():
+                        turning = 0
+
+                        for path in paths:
+                            steps = [
+                                (
+                                    b[0] - a[0],
+                                    b[1] - a[1]
+                                )
+                                for a, b in zip(path, path[1:])
+                            ]
+
+                            if len(set(steps)) > 1:
+                                turning += 1
+
+                        print(
+                            f"{word}: total={len(paths)}, "
+                            f"turning={turning}, "
+                            f"straight={len(paths) - turning}"
+                        )
+
+            view = result.image.copy()
+
+            cv2.putText(
+                view,
+                f"B2 | AR: {result.status} | T4: {result.output.state}",
+                (12, 28),
+                cv2.FONT_HERSHEY_SIMPLEX,
+                0.55,
+                (0, 255, 255),
+                2
+            )
+
+            cv2.imshow("B2 Free-Path Words LIVE", view)
+
+            if cv2.waitKey(1) & 0xFF == ord("q"):
+                break
+
+    finally:
+        camera.release()
+        pipeline.close()
+        cv2.destroyAllWindows()
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,29 @@
+{
+  "base_python_files": 38,
+  "changed_python_files_inside_B1": [
+    "B1/ar_wordsearch/__main__.py",
+    "B1/evaluate.py",
+    "B1/evaluate_camera.py",
+    "B1/experiments/B1/evaluate_required.py",
+    "B1/experiments/B1/evaluate_snapshots.py",
+    "B1/run.py",
+    "B1/src/B1/grid.py",
+    "B1/src/B1/recognition.py",
+    "B1/src/T4/async_recognition.py",
+    "B1/src/T4/runtime.py",
+    "B1/src/T4/stability.py",
+    "B1/src/T4/tracking.py",
+    "B1/src/T5/integration.py"
+  ],
+  "added_python_files_inside_B1": [
+    "B1/src/T4/arabic_evidence.py",
+    "B1/src/T5/fast_projection.py",
+    "B1/experiments/B1/test_refinement.py",
+    "B1/experiments/B1/test_performance_v32.py",
+    "B1/experiments/B1/verify_integrated_v32.py"
+  ],
+  "missing_base_python_files": [],
+  "core_src_files_verified_against_user_archive": 49,
+  "core_src_mismatches": 0,
+  "package_scope": "B1 only"
+}

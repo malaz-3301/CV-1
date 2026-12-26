@@ -1,0 +1,100 @@
+[
+  {
+    "n": 9,
+    "font": "NotoSansArabic-Medium.ttf",
+    "detected": 9,
+    "accuracy": 0.9506,
+    "found": [
+      "نور",
+      "علم",
+      "فجر",
+      "ورد",
+      "صبر",
+      "خيل",
+      "حلم",
+      "طريق"
+    ],
+    "false_positive": []
+  },
+  {
+    "n": 11,
+    "font": "NotoSansArabic-Medium.ttf",
+    "detected": 11,
+    "accuracy": 0.9752,
+    "found": [
+      "نور",
+      "علم",
+      "فجر",
+      "ورد",
+      "خيل",
+      "حلم",
+      "طريق"
+    ],
+    "false_positive": []
+  },
+  {
+    "n": 13,
+    "font": "NotoSansArabic-Medium.ttf",
+    "detected": 13,
+    "accuracy": 0.9645,
+    "found": [
+      "نور",
+      "فجر",
+      "ورد",
+      "صبر",
+      "خيل",
+      "حلم",
+      "طريق"
+    ],
+    "false_positive": []
+  },
+  {
+    "n": 14,
+    "font": "NotoSansArabic-Medium.ttf",
+    "detected": 14,
+    "accuracy": 0.9643,
+    "found": [
+      "نور",
+      "علم",
+      "فجر",
+      "ورد",
+      "صبر",
+      "خيل",
+      "حلم",
+      "طريق"
+    ],
+    "false_positive": []
+  },
+  {
+    "n": 15,
+    "font": "NotoSansArabic-Medium.ttf",
+    "detected": 15,
+    "accuracy": 0.9422,
+    "found": [
+      "علم",
+      "فجر",
+      "ورد",
+      "صبر",
+      "خيل",
+      "حلم",
+      "طريق"
+    ],
+    "false_positive": []
+  },
+  {
+    "n": 16,
+    "font": "NotoSansArabic-Medium.ttf",
+    "detected": 16,
+    "accuracy": 0.9648,
+    "found": [
+      "نور",
+      "علم",
+      "فجر",
+      "ورد",
+      "صبر",
+      "خيل",
+      "طريق"
+    ],
+    "false_positive": []
+  }
+]
